@@ -47,7 +47,7 @@ Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 |        6 mm|          21 mm|             1 | Karbidi          | Tulossa 9/2022, [6×6×21×63](https://www.sorotec.de/shop/End-Mill-Z1--6-0mm-SL-21-PRO-ALU.html)
 |        3 mm|          11 mm|             1 | Karbidi          | Tulossa 9/2022, [3×3×11×39](https://www.sorotec.de/shop/End-Mill-Z1--3-0mm-SL-11-PRO-ALU.html) |
 
-# Rauta, teräs, muut metallit
+# Rauta, teräs
 
 Metallien jyrsintään voi käyttää alla olevien lisäksi yleisteriä.
 Näitä teriä voi käyttää myös puulle ja muille pehmeille materiaaleille.
