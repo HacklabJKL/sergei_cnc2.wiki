@@ -13,26 +13,27 @@ Rauhallisilla asetuksilla myös terästä voi jyrsiä.
 Metallien jyrsinnässä leikkuuneste on tarpeen.
 Yleisterät ovat yleensä hieman kompromissiratkaisuja, jotka eivät välttämättä jätä kaikkein siisteintä jyrsintäjälkeä.
 
-| Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
-|:----------:|:-------------:|:-------------:|------------------|------------|
-|        8 mm|          70 mm|             4 | HSS              | Tulossa 10/2022, [8×8×70×120](https://www.ebay.com/itm/393456873825) |
-|        6 mm|          38 mm|             2 | Karbidi          | Tulossa 9/2022, [6×6×38×76](https://www.sorotec.de/shop/END-Mill-Z2-30---6-0mm-SL-38-UNI-XL.html) |
-|        6 mm|          30 mm|             2 | HSS              | Tulossa 10/2022, [6×6×30×68](https://www.ebay.com/itm/353084980268) |
-|        6 mm|          15 mm|             3 | Karbidi          | 6×6×15×50  |
-|        3 mm|           8 mm|             4 | HSS              | [3×6×8×52](https://www.ebay.com/itm/165470796191)|
-|        3 mm|           8 mm|             1 | Karbidi          | |
-|        1 mm|           4 mm|             2 | HSS              | [1×6×4×51](https://www.ebay.com/itm/165467880081)|
-|      0.8 mm|           3 mm|             2 | Volframiteräs    | Tulossa 10/2022, [0.8×3.2×3×38](https://www.ebay.com/itm/353584891968)|
+| ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
+|:--:|:----------:|:-------------:|:-------------:|------------------|------------|
+|    |        8 mm|          70 mm|             4 | HSS              | Tulossa 10/2022, [8×8×70×120](https://www.ebay.com/itm/393456873825) |
+| #61|        6 mm|          38 mm|             2 | Karbidi          | Tulossa 9/2022, [6×6×38×76](https://www.sorotec.de/shop/END-Mill-Z2-30---6-0mm-SL-38-UNI-XL.html) |
+|    |        6 mm|          30 mm|             2 | HSS              | Tulossa 10/2022, [6×6×30×68](https://www.ebay.com/itm/353084980268) |
+|    |        6 mm|          15 mm|             3 | Karbidi          | 6×6×15×50  |
+|    |        3 mm|           8 mm|             4 | HSS              | [3×6×8×52](https://www.ebay.com/itm/165470796191)|
+|    |        3 mm|           8 mm|             1 | Karbidi          | |
+| #20|        2 mm|           6 mm|             3 | Karbidi          | 2×4×6×50 |
+|    |        1 mm|           4 mm|             2 | HSS              | [1×6×4×51](https://www.ebay.com/itm/165467880081)|
+|    |      0.8 mm|           3 mm|             2 | Volframiteräs    | Tulossa 10/2022, [0.8×3.2×3×38](https://www.ebay.com/itm/353584891968)|
 
 # Puu, muovi, muut pehmeät materiaalit
 
 Nämä terät sopivat pehmeille materiaaleille, mutta eivät metallille.
 Osassa teristä on vastakierre, joka vähentää jyrsittävän materiaalin reunojen rispaantumista.
 
-| Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
-|:----------:|:-------------:|:-------------:|------------------|------------|
-|        4 mm|          22 mm|             1 | Karbidi          | Tulossa 9/2022, [4×4×22×45](https://www.sorotec.de/shop/End-Mill-Z1--4-0mm-ECO-22.html)
-|        2 mm|           8 mm|             2 | Karbidi          | Tulossa 9/2022, [2×3.2×8×38](https://www.sorotec.de/shop/End-Mill-Double-Flute--2-0mm--downcut-spiral.html) |
+| ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
+|:--:|:----------:|:-------------:|:-------------:|------------------|------------|
+| #41|        4 mm|          22 mm|             1 | Karbidi          | Tulossa 9/2022, [4×4×22×45](https://www.sorotec.de/shop/End-Mill-Z1--4-0mm-ECO-22.html)
+| #21|        2 mm|           8 mm|             2 | Karbidi          | Tulossa 9/2022, [2×3.2×8×38](https://www.sorotec.de/shop/End-Mill-Double-Flute--2-0mm--downcut-spiral.html) |
 
 
 # Alumiini
@@ -41,11 +42,11 @@ Alumiiniterissä on hieman muista metalleista poikkeava leikkuukulma ja terä on
 Näitä teriä voi käyttää myös puulle ja muille pehmeille materiaaleille.
 Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 
-| Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
-|:----------:|:-------------:|:-------------:|------------------|------------|
-|        6 mm|          40 mm|             3 | Karbidi          | Erikoispitkä varsi, vaatii hitaan liikkeen ja ison pyörimisnopeuden. [6x6x40x150](https://www.ebay.com/itm/154648626023) |
-|        6 mm|          21 mm|             1 | Karbidi          | Tulossa 9/2022, [6×6×21×63](https://www.sorotec.de/shop/End-Mill-Z1--6-0mm-SL-21-PRO-ALU.html)
-|        3 mm|          11 mm|             1 | Karbidi          | Tulossa 9/2022, [3×3×11×39](https://www.sorotec.de/shop/End-Mill-Z1--3-0mm-SL-11-PRO-ALU.html) |
+| ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
+|:--:|:----------:|:-------------:|:-------------:|------------------|------------|
+|    |        6 mm|          40 mm|             3 | Karbidi          | Erikoispitkä varsi, vaatii hitaan liikkeen ja ison pyörimisnopeuden. [6x6x40x150](https://www.ebay.com/itm/154648626023) |
+| #62|        6 mm|          21 mm|             1 | Karbidi          | Tulossa 9/2022, [6×6×21×63](https://www.sorotec.de/shop/End-Mill-Z1--6-0mm-SL-21-PRO-ALU.html)
+| #32|        3 mm|          11 mm|             1 | Karbidi          | Tulossa 9/2022, [3×3×11×39](https://www.sorotec.de/shop/End-Mill-Z1--3-0mm-SL-11-PRO-ALU.html) |
 
 # Rauta, teräs
 
@@ -57,18 +58,18 @@ Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 
 V-muotoiset terät sopivat kaiverrukseen ja kulmien viistoamiseen.
 
-| Halkaisija | Kärjen halkaisija | Viistekulma   | Terän materiaali | Lisätiedot |
-|:----------:|:-----------------:|:-------------:|------------------|------------|
-|        4 mm|              0 mm |          90°  | HSS              | [4×4×6×50](https://www.ebay.com/itm/164399220215) |
-|      3.2 mm|              0 mm |          45°  | Karbidi          | Tulossa 9/2022, erityisesti kaiverrukseen, [3.2×3.2×6x38](https://www.sorotec.de/shop/V-Router-Bit-45-.html) |
-|        3 mm|            0.3 mm |          60°  | Karbidi          |            |
+| ID | Halkaisija | Kärjen halkaisija | Viistekulma   | Terän materiaali | Lisätiedot |
+|:--:|:----------:|:-----------------:|:-------------:|------------------|------------|
+|    |        4 mm|              0 mm |          90°  | HSS              | [4×4×6×50](https://www.ebay.com/itm/164399220215) |
+| #91|      3.2 mm|              0 mm |          45°  | Karbidi          | Tulossa 9/2022, erityisesti kaiverrukseen, [3.2×3.2×6x38](https://www.sorotec.de/shop/V-Router-Bit-45-.html) |
+|    |        3 mm|            0.3 mm |          60°  | Karbidi          |            |
 
 # Pallopääterät
 
 Pallopääterillä voi jyrsiä kolmiulotteisia kaarevia pintoja.
 
-| Halkaisija | Leikkuupituus | Terän materiaali | Lisätiedot |
-|:----------:|:-------------:|------------------|------------|
-|       12 mm|         10 mm | HSS              | [Tamo 1502](https://www.poratuuli.fi/tamo-jyrsintera-1502) |
-|        3 mm|         20 mm | Karbidi          | [3×3×20×38](https://www.sorotec.de/shop/Radius-Mill--3-0mm-SL-20-0-ECO.html) |
+| ID | Halkaisija | Leikkuupituus | Terän materiaali | Lisätiedot |
+|:--:|:----------:|:-------------:|------------------|------------|
+|    |       12 mm|         10 mm | HSS              | [Tamo 1502](https://www.poratuuli.fi/tamo-jyrsintera-1502) |
+| #39|        3 mm|         20 mm | Karbidi          | [3×3×20×38](https://www.sorotec.de/shop/Radius-Mill--3-0mm-SL-20-0-ECO.html) |
 
