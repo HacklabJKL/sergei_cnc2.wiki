@@ -9,3 +9,6 @@ Mahdollisesti taajuusmuuttaja on virhetilassa.
 Kytke On/Off-kytkin Off-tilaan n. minuutiksi tai katso alhaalta luukun takaa onko taajuusmuuttajan näytöllä virhekoodi.
 Taajuusmuuttajan Stop/Reset-napilla voi koittaa myös nollata.
 
+Jos karamoottori käynnistyy mutta pysähtyy muutaman sekunnin kuluttua, on se luultavasti ylikuumentunut.
+Karamoottorin vieressä on 50°C ylilämpökytkin.
+
