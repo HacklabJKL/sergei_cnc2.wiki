@@ -23,3 +23,47 @@ Työkalurivin painikkeet vasemmalta oikealle:
 * ![image](https://user-images.githubusercontent.com/922265/192027939-a21703e8-8e06-4e84-bae4-86b6e948a09c.png) **Toggle drag/rotate mode:** Valitsee siirtääkö vai pyörittääkö hiirellä raahaus näkymää. Pyörityksen voi tehdä myös painamalla hiiren rullaa.
 * ![image](https://user-images.githubusercontent.com/922265/192027959-2282dc6c-1f4f-40a8-9e41-47c07a33281a.png) **Clear live plot:** Pyyhkii 3D-näkymästä historiaviivat, eli sen mitä reittiä on tähän mennessä kuljettu.
 
+## Manual control -välilehti
+
+Käytön aluksi akselit pitää ajaa "Home all"-kytkimellä kotiutuskytkimiinsä.
+Oven pitää olla suljettuna jotta kotiutuksen saa käyntiin.
+
+Kun akselit on kotiutettu, tulee näkyviin manuaaliohjauksen kontrollit:
+![image](https://user-images.githubusercontent.com/922265/192028351-f447a149-73aa-4109-a584-6bc44d24db2e.png)
+
+Plus- ja miinusnapeilla voi ajaa akseleita joko jatkuvasti tai pykälittäin.
+Käytännössä kätevämpää on käyttää fyysistä [ohjauskonsolia](Ohjauskytkimet-ja--konsoli).
+
+**Touch off**-painikkeella voi asettaa akselin nollakohdan, tai muun halutun arvon.
+Sen painaminen avaa dialogin:
+![image](https://user-images.githubusercontent.com/922265/192028742-d1884732-16d5-4d61-b437-930e97d30465.png)
+
+Ohjauskonsolissa on pikanapit akseleiden nollakohtien asettamiseen. **Touch off** on kätevä jos tarkoitus ei ole asettaa nollakoordinaatti, vaan jokin muu arvo. Esimerkiksi jos tietää kohdistusreiän sijainnin CAD-kuvassa, voi sen avulla asettaa LinuxCNC:n koordinaatiston.
+
+![image](https://user-images.githubusercontent.com/922265/192029033-7f48e99d-84e8-4f23-aaed-2243ebf29bbd.png)
+
+**Spindle**-säätimillä voi käynnistää jyrsinkaran pyörityksen joko myötä- tai vastapäivään. Vastapäivään pyöritys on joskus tehokas muovilastujen irrottaja. Oven täytyy olla suljettuna, jotta jyrsinkara käynnistyisi.
+
+## Sivupalkki
+
+![image](https://user-images.githubusercontent.com/922265/192029365-458820f8-3e23-4b2e-b2e3-71e25cdb66d8.png)
+
+* **Clear notifications:** Sulkee oikeaan alakulmaan ilmestyvät LinuxCNC:n virheilmoitukset ja varoitukset.
+* **Home all axis:** Käynnistää akselien kotiutuksen, indikaattori on vihreä kun kotiutus on tehty.
+
+Tilaindikaattorit:
+* **Spindle target / at speed:** Karamoottorin tavoitenopeus, ja indikaattori onko se saavutettu.
+* **+48V supply status:** Ovatko liikemoottorien virrat päällä.
+* **Mode & door switch status:** Onko ovikytkin painettuna.
+* **Emergency stop off:** Onko hätäseis pois päältä.
+* **Motor full power mode:** Liikemoottorien teho on rajoitettu oven ollessa auki.
+* **Motor status:** Moottoriohjaimien virhe/ylikuormitussignaali.
+
+Koordinaatistot:
+* **G54/G55/G56/G57:** Valitsee käytettävän koordinaatiston. G54 on oletus, muita voi käyttää jos tarvitsee useampia nollakohtia tai jyrsii vuoronperään useampaa kappaletta.
+* **Clear global offsets (G92):** Tyhjentää G92-koordinaatiston asetukset. Näitä ei yleensä tarvita ja oletuksena ne ovat nollassa.
+* **Clear work offsets (G5x):** Tyhjentää valitun G5x-koordinaatiston asetukset. Tämän jälkeen nollakohta on jyrsintäpöydän keskellä.
+* **Zero X/Y/Z:** Asettaa valitun koordinaatiston nollakohdan kullakin akselilla siihen, missä jyrsinterä nyt on.
+* **Koordinaatistolukemat:** Näyttää koneen absoluuttisissa koordinaateissa, mihin suhteellinen nollakohta on asetettu. Extra-rivillä näkyy ohjauskonsolista tehdyt hienosäädöt.
+
+Probe-anturi: anturilla voi nollata koordinaatiston tarkemmin. Tämä on vielä työn alla, toistaiseksi käytettävissä on laatikosta löytyvä probe-levy, jolla voi nollata Z-koordinaatin kappaleen yläpintaan.
