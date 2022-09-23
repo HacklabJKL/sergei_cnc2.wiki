@@ -29,6 +29,7 @@ Käytön aluksi akselit pitää ajaa "Home all"-kytkimellä kotiutuskytkimiinsä
 Oven pitää olla suljettuna jotta kotiutuksen saa käyntiin.
 
 Kun akselit on kotiutettu, tulee näkyviin manuaaliohjauksen kontrollit:
+
 ![image](https://user-images.githubusercontent.com/922265/192028351-f447a149-73aa-4109-a584-6bc44d24db2e.png)
 
 Plus- ja miinusnapeilla voi ajaa akseleita joko jatkuvasti tai pykälittäin.
@@ -36,6 +37,7 @@ Käytännössä kätevämpää on käyttää fyysistä [ohjauskonsolia](Ohjausky
 
 **Touch off**-painikkeella voi asettaa akselin nollakohdan, tai muun halutun arvon.
 Sen painaminen avaa dialogin:
+
 ![image](https://user-images.githubusercontent.com/922265/192028742-d1884732-16d5-4d61-b437-930e97d30465.png)
 
 Ohjauskonsolissa on pikanapit akseleiden nollakohtien asettamiseen. **Touch off** on kätevä jos tarkoitus ei ole asettaa nollakoordinaatti, vaan jokin muu arvo. Esimerkiksi jos tietää kohdistusreiän sijainnin CAD-kuvassa, voi sen avulla asettaa LinuxCNC:n koordinaatiston.
