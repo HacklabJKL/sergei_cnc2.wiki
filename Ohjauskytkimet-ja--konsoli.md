@@ -1,5 +1,3 @@
-# Ohjauskytkimet ja -konsoli
-
 <img src="https://user-images.githubusercontent.com/922265/192011610-a8321d0f-ee23-43a1-875f-7c04d2f2d647.png" width="400" />
 
 ## Ohjauskytkimet
