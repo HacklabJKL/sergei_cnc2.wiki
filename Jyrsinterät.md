@@ -23,7 +23,7 @@ Yleisterät ovat yleensä hieman kompromissiratkaisuja, jotka eivät välttämä
 | #31|        3 mm|           8 mm|             4 | HSS              | [3×6×8×52](https://www.ebay.com/itm/165470796191)|
 | #30|        3 mm|           8 mm|             1 | Karbidi          | 1-flute flat |
 | #20|        2 mm|           6 mm|             3 | Karbidi          | 2×4×6×50 |
-| #10|        1 mm|           4 mm|             2 | HSS              | [1×6×4×51](https://www.ebay.com/itm/165467880081)|
+| #10|        1 mm|           5 mm|             2 | HSS              | [1×6×5×51](https://www.ebay.com/itm/165467880081)|
 | #08|      0.8 mm|           3 mm|             2 | Volframiteräs    | Tulossa 10/2022, [0.8×3.2×3×38](https://www.ebay.com/itm/353584891968)|
 
 # Puu, muovi, muut pehmeät materiaalit
