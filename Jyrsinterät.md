@@ -16,7 +16,7 @@ Yleisterät ovat yleensä hieman kompromissiratkaisuja, jotka eivät välttämä
 | ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
 |:--:|:----------:|:-------------:|:-------------:|------------------|------------|
 | #81|        8 mm|          70 mm|             4 | HSS              | Tulossa 10/2022, [8×8×70×120](https://www.ebay.com/itm/393456873825) |
-| #61|        6 mm|          38 mm|             2 | Karbidi          | Tulossa 9/2022, [6×6×38×76](https://www.sorotec.de/shop/END-Mill-Z2-30---6-0mm-SL-38-UNI-XL.html) |
+| #61|        6 mm|          38 mm|             2 | Karbidi          | [6×6×38×76](https://www.sorotec.de/shop/END-Mill-Z2-30---6-0mm-SL-38-UNI-XL.html) |
 | #63|        6 mm|          30 mm|             2 | HSS              | Tulossa 10/2022, [6×6×30×68](https://www.ebay.com/itm/353084980268) |
 | #60|        6 mm|          15 mm|             3 | Karbidi          | 6×6×15×50  |
 | #40|        4 mm|          10 mm|             3 | Karbidi          | 4×4×10×50  |
@@ -34,8 +34,8 @@ Puuteriä on lisää myös puutyötilan oikeanpuolimmaisessa kaapissa [Boschin l
 
 | ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
 |:--:|:----------:|:-------------:|:-------------:|------------------|------------|
-| #41|        4 mm|          22 mm|             1 | Karbidi          | Tulossa 9/2022, [4×4×22×45](https://www.sorotec.de/shop/End-Mill-Z1--4-0mm-ECO-22.html)
-| #21|        2 mm|           8 mm|             2 | Karbidi          | Tulossa 9/2022, [2×3.2×8×38](https://www.sorotec.de/shop/End-Mill-Double-Flute--2-0mm--downcut-spiral.html) |
+| #41|        4 mm|          22 mm|             1 | Karbidi          | [4×4×22×45](https://www.sorotec.de/shop/End-Mill-Z1--4-0mm-ECO-22.html)
+| #21|        2 mm|           8 mm|             2 | Karbidi          | [2×3.2×8×38](https://www.sorotec.de/shop/End-Mill-Double-Flute--2-0mm--downcut-spiral.html) |
 
 
 # Alumiini
@@ -47,8 +47,8 @@ Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 | ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
 |:--:|:----------:|:-------------:|:-------------:|------------------|------------|
 | #69|        6 mm|          40 mm|             3 | Karbidi          | Erikoispitkä varsi, vaatii hitaan liikkeen ja ison pyörimisnopeuden. [6x6x40x150](https://www.ebay.com/itm/154648626023) |
-| #62|        6 mm|          21 mm|             1 | Karbidi          | Tulossa 9/2022, [6×6×21×63](https://www.sorotec.de/shop/End-Mill-Z1--6-0mm-SL-21-PRO-ALU.html)
-| #32|        3 mm|          11 mm|             1 | Karbidi          | Tulossa 9/2022, [3×3×11×39](https://www.sorotec.de/shop/End-Mill-Z1--3-0mm-SL-11-PRO-ALU.html) |
+| #62|        6 mm|          21 mm|             1 | Karbidi          | [6×6×21×63](https://www.sorotec.de/shop/End-Mill-Z1--6-0mm-SL-21-PRO-ALU.html)
+| #32|        3 mm|          11 mm|             1 | Karbidi          | [3×3×11×39](https://www.sorotec.de/shop/End-Mill-Z1--3-0mm-SL-11-PRO-ALU.html) |
 
 # Rauta, teräs
 
@@ -63,7 +63,7 @@ V-muotoiset terät sopivat kaiverrukseen ja kulmien viistoamiseen.
 | ID | Halkaisija | Kärjen halkaisija | Viistekulma   | Terän materiaali | Lisätiedot |
 |:--:|:----------:|:-----------------:|:-------------:|------------------|------------|
 | #94|        4 mm|              0 mm |          90°  | HSS              | [4×4×6×50](https://www.ebay.com/itm/164399220215) |
-| #91|      3.2 mm|              0 mm |          45°  | Karbidi          | Tulossa 9/2022, erityisesti kaiverrukseen, [3.2×3.2×6x38](https://www.sorotec.de/shop/V-Router-Bit-45-.html) |
+| #91|      3.2 mm|              0 mm |          45°  | Karbidi          | Kaiverrukseen, [2×3.2×6x38](https://www.sorotec.de/shop/V-Router-Bit-45-.html) |
 | #92|        3 mm|            0.3 mm |          60°  | Karbidi          |            |
 
 # Pallopääterät
