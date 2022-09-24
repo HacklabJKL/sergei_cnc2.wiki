@@ -23,13 +23,13 @@ Nämä ovat pelkkiä karkeita nyrkkisääntöjä, paljon riippuu myös jyrsintä
 |            | 100 mm/min     | 200 mm/min  | 1000 mm/min | 1000 mm/min |
 |            | 0.5 mm syvyys  | 1 mm syvyys | 2 mm syvyys | 3 mm syvyys |
 | | | | | |
-|**Alumiini**| 24000 RPM      | 15000 RPM   | 10000 RPM   | 10000 RPM   |
+|**Alumiini**| 24000 RPM      | 15000 RPM   | 15000 RPM   | 15000 RPM   |
 |            | 50 mm/min      | 100 mm/min  | 500 mm/min  | 500 mm/min  |
 |            | 0.2 mm syvyys  |0.5 mm syvyys| 1 mm syvyys | 5 mm syvyys |
 | | | | | |
-| **Teräs**  | 24000 RPM      | 15000 RPM   | 10000 RPM   | 10000 RPM   |
-|            | 50 mm/min      | 100 mm/min  | 300 mm/min  | 300 mm/min  |
-|            | 0.1 mm syvyys  |0.2 mm syvyys| 1 mm syvyys | 1 mm syvyys |
+| **Teräs**  | 20000 RPM      | 15000 RPM   | 10000 RPM   | 6000 RPM    |
+| (karbiditerä) | 50 mm/min      | 50 mm/min   | 200 mm/min  | 200 mm/min  |
+|            | 0.1 mm syvyys  |0.2 mm syvyys| 1 mm syvyys | 2 mm syvyys |
 
 ## Jyrsintäasetusten haku FSWizardilla
 
