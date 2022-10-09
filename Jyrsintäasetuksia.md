@@ -16,11 +16,11 @@ Nämä ovat pelkkiä karkeita nyrkkisääntöjä, paljon riippuu myös jyrsintä
 | Materiaali | alle 1 mm terä | 1-2 mm terä | 3-4 mm terä | 5-8 mm terä |
 |------------|----------------|-------------|-------------|-------------|
 | **Puu**    | 24000 RPM      | 24000 RPM   | 20000 RPM   | 15000 RPM   |
-|            | 100 mm/min     | 200 mm/min  | 500 mm/min  | 800 mm/min  |
+|            | 100 mm/min     | 200 mm/min  | 1000 mm/min | 800 mm/min  |
 |            | 1 mm syvyys    | 2 mm syvyys | 3 mm syvyys | 5 mm syvyys |
 | | | | | |
 | **Muovi**  | 15000 RPM      | 12000 RPM   | 10000 RPM   | 10000 RPM   |
-|            | 100 mm/min     | 200 mm/min  | 1000 mm/min | 1000 mm/min |
+|            | 100 mm/min     | 200 mm/min  | 1000 mm/min |  800 mm/min |
 |            | 0.5 mm syvyys  | 1 mm syvyys | 2 mm syvyys | 3 mm syvyys |
 | | | | | |
 |**Alumiini**| 24000 RPM      | 15000 RPM   | 15000 RPM   | 15000 RPM   |
