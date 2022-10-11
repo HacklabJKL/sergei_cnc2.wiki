@@ -1,9 +1,9 @@
 Jyrsimen nopeudet asetetaan CAM-ohjelmassa materiaalin ja käytettävän terän mukaan.
 Jyrsintäasetuksissa on kolme tärkeää parametria:
 
-* **Spindle speed:** terän pyörimisnopeus (RPM, kierrosta minuutissa, tällä koneella 6000 - 24000 RPM)
-* **Feedrate:** terän liikenopeus (mm/min, millimetriä minuutissa, tällä koneella 1 - 6000 mm/min)
-* **Depth of cut:** kuinka syvälle materiaaliin terä työntyy.
+* **Spindle speed:** karanopeus eli terän pyörimisnopeus (RPM, kierrosta minuutissa, tällä koneella 6000 - 24000 RPM)
+* **Feedrate:** syöttönopeus eli terän liikenopeus (mm/min, millimetriä minuutissa, tällä koneella 1 - 6000 mm/min)
+* **Depth of cut:** kuinka syvälle materiaaliin terä työntyy. Paksumpi materiaali leikataan siivu kerrallaan.
 
 Näistä pyörimis- ja liikenopeutta voi muuttaa myös lennosta ohjauskonsolin override-säätimillä.
 Jyrsintäsyvyyttä voi muuttaa vain CAM-ohjelmassa.
@@ -12,6 +12,10 @@ Jyrsintäsyvyyttä voi muuttaa vain CAM-ohjelmassa.
 
 Tässä hyviä perusasetuksia eri materiaaleille ja terille.
 Nämä ovat pelkkiä karkeita nyrkkisääntöjä, paljon riippuu myös jyrsintäpolusta ja esim. terän pituudesta.
+
+Useimmiten näitä on varaa säätää ylöspäin *Feed Override* säätimellä, kun näkee jyrsinnän lähtevän hyvin liikkeelle.
+Jos on epävarma, voi myös aluksi laittaa *Feed Override*:n vaikka 50%:iin kunnes näkee mitä tapahtuu.
+Korvia raastava meteli toimii vihjeenä siitä, että nopeus ei ole kohdallaan - mutta joskus esim. pyörimisnopeuden nosto voi auttaa enemmän kuin liikenopeuden laskeminen.
 
 | Materiaali | alle 1 mm terä | 1-2 mm terä | 3-4 mm terä | 5-8 mm terä |
 |------------|----------------|-------------|-------------|-------------|
@@ -27,8 +31,12 @@ Nämä ovat pelkkiä karkeita nyrkkisääntöjä, paljon riippuu myös jyrsintä
 |            | 50 mm/min      | 100 mm/min  | 500 mm/min  | 500 mm/min  |
 |            | 0.2 mm syvyys  |0.5 mm syvyys| 1 mm syvyys | 5 mm syvyys |
 | | | | | |
-| **Teräs**  | 20000 RPM      | 15000 RPM   | 10000 RPM   | 6000 RPM    |
-| (karbiditerä) | 50 mm/min      | 50 mm/min   | 200 mm/min  | 200 mm/min  |
+| **Teräs**  | 24000 RPM      | 24000 RPM   | 15000 RPM   | 10000 RPM    |
+| (karbiditerä) | 50 mm/min      | 100 mm/min   | 200 mm/min  | 200 mm/min  |
+|            | 0.1 mm syvyys  |0.2 mm syvyys| 1 mm syvyys | 2 mm syvyys |
+| | | | | |
+| **Teräs**  | 20000 RPM      | 15000 RPM   | 10000 RPM   | 8000 RPM    |
+| (HSS-terä) | 50 mm/min      | 50 mm/min   | 100 mm/min  | 200 mm/min  |
 |            | 0.1 mm syvyys  |0.2 mm syvyys| 1 mm syvyys | 2 mm syvyys |
 
 ## Jyrsintäasetusten haku FSWizardilla
