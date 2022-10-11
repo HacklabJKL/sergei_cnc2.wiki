@@ -14,6 +14,7 @@ Useimmin tarvitut työtilat ovat:
 * [Mesh Workbench](https://wiki.freecadweb.org/Mesh_Workbench): Muista ohjelmista tuotujen polygonimuotoisten mallien (kuten STL-tiedostot) käsittely
 
 Käyttöliittymän vasemmassa laidassa näkyy puurakenteena kaikki kappaleet ja muut objektit, joita tiedostossa on.
+Kappaleita voi piilottaa näkyvistä valitsemalla ne ja painamalla välilyöntiä.
 
 Oikean reunan 3D-näkymässä voi valita kappaleita tai niiden yksittäisiä osia, kuten pintoja, särmiä tai kulmapisteitä.
 Näkymää voi käyttää myös mittojen tarkistamiseen, sillä alareunan tilarivillä näkyy koordinaatit joiden kohdalla hiiri on.
@@ -23,8 +24,27 @@ Esimerkiksi yllä kuvassa nähdään että kuution yläpinnan Z = 10 mm.
 
 Kappaleita voi suunnitella FreeCAD:lla kahdella tavalla:
 
-1. 2-ulotteisten mittakaavapiirrosten pohjalta **Part Design** -työtilassa. Tämä soveltuu erityisesti monimutkaisemmille kappaleille, joissa on tarkkoja mittoja. Oppaita: [FreeCAD Creating a Simple Part with PartDesign](https://wiki.freecadweb.org/Creating_a_simple_part_with_PartDesign) [FreeCAD Basic Part Design Tutorial](https://wiki.freecadweb.org/Basic_Part_Design_Tutorial], [K.Kotron opasvideo suomeksi](https://www.youtube.com/watch?v=vGX0dhbIshM)
+1. 2-ulotteisten mittakaavapiirrosten pohjalta **Part Design** -työtilassa. Tämä soveltuu erityisesti monimutkaisemmille kappaleille, joissa on tarkkoja mittoja. Oppaita: [FreeCAD Creating a Simple Part with PartDesign](https://wiki.freecadweb.org/Creating_a_simple_part_with_PartDesign) [FreeCAD Basic Part Design Tutorial](https://wiki.freecadweb.org/Basic_Part_Design_Tutorial), [K.Kotron opasvideo suomeksi](https://www.youtube.com/watch?v=vGX0dhbIshM)
 
 2. 3-ulotteisia perusmuotoja yhdistelemällä **Part**-työtilassa. Tämä sopii kappaleille, joissa on vain vähän yksityiskohtia - esimerkkinä laatikko, jossa on reikiä. Oppaita: [FreeCAD Whiffle Ball Tutorial](https://wiki.freecadweb.org/Whiffle_Ball_tutorial), [Rick Hoeferin opasvideo englanniksi](https://www.youtube.com/watch?v=izAB2ax3Mis)
 
 # 3D-mallien tuonti muista ohjelmista
+
+Yleisimmät tiedostomuodot 3D-malleille ovat STL ja STEP. Näistä STEP on suositeltavampi, koska se pystyy esittämään myös kaarevat pinnat alkuperäisessä muodossaan.
+
+**STEP**-tiedoston avaus onnistuu **Part**-työtilassa valitsemalla valikosta *Part* → *Import CAD...*.
+Kappale on heti sopivassa muodossa jyrsintäpolkujen luontia varten.
+
+**STL**-tiedoston avaus tapahtuu **Mesh Design** -työtilassa valitsemalla valikosta *Meshes* → *Import Mesh...*.
+Tuotu malli täytyy kuitenkin muuttaa polygonimallista solidiksi eli yhtenäiseksi kappaleeksi ennen kuin sitä voi käyttää **Path**-työtilassa.
+Muunnos tapahtuu näin:
+
+1. Vaihda **Part**-työtilaan.
+2. Valitse polygonimalli ![](https://user-images.githubusercontent.com/922265/195073015-e1d3ba44-e076-455e-a3b6-4fbdc1084984.png) vasemman reunan listasta ja sitten valikosta *Part* → *Create shape from mesh...*.
+3. Avautuvassa dialogissa valitse *Sew shape* ja aseta toleranssiksi esimerkiksi 0.1 millimetriä. Tämä määrää kuinka lähekkäiset pisteet yhdistetään samaksi pinnaksi.
+3. Nyt listaan tulee kappaleeksi muunnettu kopio ![](https://user-images.githubusercontent.com/922265/195073211-22a27e8a-be11-4aa2-ab7e-64cf254c10a3.png). Valitse se.
+4. Malli koostuu yhä erillisistä kolmioista, mikä vaikeuttaa sen käsittelyä. Valitse *Part* → *Create a copy* → *Refine shape*, mikä yhdistää samassa tasossa olevat kolmiot yhtenäisiksi pinnoiksi.
+5. Lopuksi valitaan vielä äskeinen *Refine*-kopio, ja valitaan *Part* → *Convert to solid*.
+6. Nyt tuloksena on viimein **Path**-työtilalle soveltuva kappale ![image](https://user-images.githubusercontent.com/922265/195075110-aed48ea9-6940-4766-9f83-5397b9ee32f6.png). Voit poistaa muut objektit listasta valitsemalla ne ja painamalla <kbd>Del</kbd>.
+
+
