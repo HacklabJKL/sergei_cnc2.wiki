@@ -47,4 +47,26 @@ Muunnos tapahtuu näin:
 5. Lopuksi valitaan vielä äskeinen *Refine*-kopio, ja valitaan *Part* → *Convert to solid*.
 6. Nyt tuloksena on viimein **Path**-työtilalle soveltuva kappale ![image](https://user-images.githubusercontent.com/922265/195075110-aed48ea9-6940-4766-9f83-5397b9ee32f6.png). Voit poistaa muut objektit listasta valitsemalla ne ja painamalla <kbd>Del</kbd>.
 
+# Asetukset Path-työtilalle
+
+Hacklabin CNC-työaseman tietokoneella FreeCAD:n asetukset ovat valmiiksi sopivat, mutta kotikoneella käytettäessä täytyy tehdä pari muutosta:
+
+1. Valitse työkalurivin pudotusvalikosta *Path* -työtila.
+2. Avaa valikosta *Edit* → *Preferences*.
+3. Valitse vasemmalta *General*, yläreunasta *Units* ja sitten *Unit system: Metric small parts & CNC (mm, mm/min)*.
+4. Valitse vasemmalta *Path* ja aseta *Post processor*-osiosta *Default Post Processor: LinuxCNC*
+5. Valitse ylhäältä *Advanced*-välilehti, ja kytke päälle *Enable OCL dependent features*.
+
+Lisäksi on hyödyllistä lisätä Hacklabin CNC:lle tehdyt oletusasetukset ja työkalukirjasto:
+
+1. Lataa repository `git`:llä, tai [.zip-tiedostona](https://github.com/HacklabJKL/sergei_cnc2/archive/refs/heads/main.zip)
+2. Valitse FreeCADin asetuksissa vasemmalta *Path* ja *General*-osiosta aseta *Path*:ksi lataamasi hakemisto *CAM_configs/FreeCAD*.
+3. Aseta *Template*:ksi lataamasi *CAM_configs/FreeCAD/job_FreeCAD_template.json*
+
+Osa Path-toiminnoista on toistaiseksi kokeellisia, ja ne täytyy kytkeä erikseen päälle.
+Näistä olennaisin on *3D Surface*, jota tarvitaan kolmiulotteisesti kaarevien pintojen jyrsintään.
+Experimental-ominaisuuksien päällekytkentään on ohje [FreeCAD:n wikissä](https://wiki.freecadweb.org/Path_experimental).
+
+Lopuksi käynnistä FreeCAD uudelleen.
+
 
