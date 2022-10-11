@@ -21,7 +21,7 @@ Yleisterät ovat yleensä hieman kompromissiratkaisuja, jotka eivät välttämä
 | #60|        6 mm|          15 mm|             3 | Karbidi          | 6×6×15×50  |
 | #40|        4 mm|          10 mm|             3 | Karbidi          | 4×4×10×50  |
 | #31|        3 mm|           8 mm|             4 | HSS              | [3×6×8×52](https://www.ebay.com/itm/165470796191)|
-| #30|        3 mm|           8 mm|             1 | Karbidi          | 1-flute flat, ei sovi teräkselle |
+| #30|        3 mm|           8 mm|             1 | Karbidi          | 1-flute flat, ei suositella teräkselle |
 | #20|        2 mm|           6 mm|             3 | Karbidi          | 2×4×6×50 |
 | #10|        1 mm|           5 mm|             2 | HSS              | [1×6×5×51](https://www.ebay.com/itm/165467880081)|
 | #08|      0.8 mm|           3 mm|             2 | Volframiteräs    | Tulossa 10/2022, [0.8×3.2×3×38](https://www.ebay.com/itm/353584891968)|
