@@ -10,6 +10,8 @@
 
 **On/Off/Setup:** On-tila on normaali käyttötila. Off-asennossa moottoreilta on virrat pois. Setup-tilassa toiminta on sama kuin ovi olisi jatkuvasti auki, eli hitaat liikkeet ovat mahdollisia mutta jyrsinterää ei saa pyörimään.
 
+**Hätäseis (oven alapuolella):** Pysäyttää kaikki moottorit ja katkaisee niiltä sähköt. Tietokone pysyy päällä, mutta G-koodin suoritus pysäytetään kokonaan eli tiedosto täytyy aloittaa alusta jatkamista varten.
+
 ## Ohjauskonsoli
 
 **Manual move / jog:** Liukusäätimellä asetetaan manuaalisten liikkeiden nopeus. Painikkeilla voi liikkua jatkuvasti joko plus- tai miinussuuntaan kullakin akselilla. Rullasäätimillä voi liikkua pykälä kerrallaan.
