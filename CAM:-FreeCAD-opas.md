@@ -28,6 +28,12 @@ Kappaleita voi suunnitella FreeCAD:lla kahdella tavalla:
 
 2. 3-ulotteisia perusmuotoja yhdistelemällä **Part**-työtilassa. Tämä sopii kappaleille, joissa on vain vähän yksityiskohtia - esimerkkinä laatikko, jossa on reikiä. Oppaita: [FreeCAD Whiffle Ball Tutorial](https://wiki.freecadweb.org/Whiffle_Ball_tutorial), [Rick Hoeferin opasvideo englanniksi](https://www.youtube.com/watch?v=izAB2ax3Mis)
 
+# 3D-mallien tuonti OpenSCAD:sta
+
+FreeCAD osaa tuoda useimmat OpenSCAD-mallit suoraan koodina, jolloin kaarevien pintojen muoto säilyy.
+
+Mallit tuodaan **OpenSCAD**-työtilan toiminnolla *Add OpenSCAD element...*.
+
 # 3D-mallien tuonti muista ohjelmista
 
 Yleisimmät tiedostomuodot 3D-malleille ovat STL ja STEP. Näistä STEP on suositeltavampi, koska se pystyy esittämään myös kaarevat pinnat alkuperäisessä muodossaan.
