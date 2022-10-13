@@ -96,3 +96,23 @@ Muihin asetuksiin ei vielä tässä vaiheessa tarvitse puuttua, joten voit paina
 Jos muutit kappaleen nollakohtaa, kannattaa piilottaa objektipuussa alkuperäinen kappale valitsemalla se ja painamalla välilyöntiä, ja tuoda *Job*:n alla oleva *Model* näkyviin.
 FreeCAD ei nimittäin siirrä alkuperäistä kappaletta vaan luo siitä linkitetyn kopion.
 
+# Jyrsinterien ja nopeuksien asettaminen
+
+Valitsemalla *Path* → *Toolbit dock* aukeaa oikeaan laitaan terälista, josta voi tuplaklikata haluamansa jyrsinterät mukaan jobiin.
+Vasemmanpuoleisesta listasta tuplaklikkaamalla pääsee asettamaan kyseiselle terälle käytettävät liike- ja pyörimisnopeudet.
+Vinkkejä saa [Jyrsintäasetuksia](https://github.com/HacklabJKL/sergei_cnc2/wiki/Jyrsint%C3%A4asetuksia)-sivulta.
+
+FreeCAD:ssa kuhunkin jyrsinterään liittyy *Tool Controller*, joka määrää nopeudet sekä *Toolbit*, joka määrää terän muodon.
+Jos käytettyä terää ei ole valmiiksi listassa, voi sen tehdä muokkaamalla *Toolbit*-asetuksia.
+
+# FreeCAD:n työstöpolut
+
+Tässä tärkeimmät FreeCAD:n tukemista erilaisista työstöpoluista:
+
+* **Profile**: Pystysuorien pintojen luonti jyrsimällä joko kappaleen sisä- tai ulkopintaa myöten.
+* **Pocket**: Kuoppien luonti jyrsimällä valitun alueen sisältä haluttuun syvyyteen asti.
+* **Adaptive**: Sisältää sekä pocket- että profile-tyyliset polut, mutta välttää koko terän leveyden käyttöä. Tästä on hyötyä erityisesti metalleja jyrsittäessä, koska se pienentää terän kuormitusta ja lastut pääsevät paremmin pois.
+* **Helix**: Pyöreiden reikien luonti jyrsimällä spiraalimaisesti alaspäin.
+* **3D Surface**: Syvyyssuunnassa kaareutuvien pintojen jyrsintä. Sopii myös tasaisille pinnoille.
+* **3D Waterline**: Pystypintojen jyrsintä korkeuskäyrien perusteella.
+
