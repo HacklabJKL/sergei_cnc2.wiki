@@ -30,9 +30,11 @@ Kappaleita voi suunnitella FreeCAD:lla kahdella tavalla:
 
 # 3D-mallien tuonti OpenSCAD:sta
 
-FreeCAD osaa tuoda useimmat OpenSCAD-mallit suoraan koodina, jolloin kaarevien pintojen muoto säilyy.
+FreeCAD osaa tuoda useimmat [OpenSCAD](https://openscad.org/)-mallit suoraan koodina, jolloin kaarevien pintojen muoto säilyy.
 
 Mallit tuodaan **OpenSCAD**-työtilan toiminnolla *Add OpenSCAD element...*.
+FreeCAD laskee OpenSCAD-koodin pohjalta muodon uusiksi perusmuodoista lähtien, samaan tapaan kuin **Part**-työtilassa kappaleita luotaessa.
+Kappaletta voi siis muokata myös graafisesti tuonnin jälkeen.
 
 # 3D-mallien tuonti muista ohjelmista
 
@@ -75,4 +77,22 @@ Experimental-ominaisuuksien päällekytkentään on ohje [FreeCAD:n wikissä](ht
 
 Lopuksi käynnistä FreeCAD uudelleen.
 
+# Path Jobin luonti
+
+Jyrsintäpolkujen luomista varten vaihda **Path**-työtilaan.
+
+Aluksi luodaan *Path* → *Job* objekti, joka kokoaa yhteen tiedot jyrsittävästä kappaleesta ja tehdyistä jyrsintäpoluista.
+Avautuvasta dialogista valitaan kappaleet, joita ollaan jyrsimässä.
+
+Tämän jälkeen aukeaa *Job Edit* -näkymän *Setup*-sivu.
+Tässä voi asettaa materiaalin mitat sekä asettaa jyrsinnässä käytettävän nollapisteen.
+Valittu nollapiste näkyy kolmivärisenä nuoliosoittimena 3D-näkymässä.
+Monesti kätevintä on laittaa nollapiste kappaleen ylä- tai alapintaan joko keskelle tai johonkin kulmista.
+Nollapisteen muuttaminen tapahtuu valitsemalla jokin kohta kappaleesta ja painamalla esimerkiksi Z=0 painiketta.
+
+![FreeCAD Path Job Edit](https://user-images.githubusercontent.com/922265/195641426-b67c909e-2eee-4498-bd36-91dfd716fd0d.png)
+
+Muihin asetuksiin ei vielä tässä vaiheessa tarvitse puuttua, joten voit painaa yläreunasta *OK*.
+Jos muutit kappaleen nollakohtaa, kannattaa piilottaa objektipuussa alkuperäinen kappale valitsemalla se ja painamalla välilyöntiä, ja tuoda *Job*:n alla oleva *Model* näkyviin.
+FreeCAD ei nimittäin siirrä alkuperäistä kappaletta vaan luo siitä linkitetyn kopion.
 
