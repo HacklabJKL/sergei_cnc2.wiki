@@ -19,7 +19,6 @@ Yleisterät ovat yleensä hieman kompromissiratkaisuja, jotka eivät välttämä
 | #61|        6 mm|          38 mm|             2 | Karbidi          | [6×6×38×76](https://www.sorotec.de/shop/END-Mill-Z2-30---6-0mm-SL-38-UNI-XL.html) |
 | #63|        6 mm|          30 mm|             2 | HSS              | Tulossa 10/2022, [6×6×30×68](https://www.ebay.com/itm/353084980268) |
 | #60|        6 mm|          15 mm|             3 | Karbidi          | 6×6×15×50  |
-| #40|        4 mm|          10 mm|             3 | Karbidi          | 4×4×10×50  |
 | #31|        3 mm|           8 mm|             4 | HSS              | [3×6×8×52](https://www.ebay.com/itm/165470796191)|
 | #30|        3 mm|           8 mm|             1 | Karbidi          | 1-flute flat, halpa yleisterä, ei suositella teräkselle |
 | #20|        2 mm|           6 mm|             3 | Karbidi          | 2×4×6×50 |
