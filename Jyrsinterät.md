@@ -56,6 +56,10 @@ Metallien jyrsintään voi käyttää alla olevien lisäksi yleisteriä.
 Näitä teriä voi käyttää myös puulle ja muille pehmeille materiaaleille.
 Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 
+| ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
+|:--:|:----------:|:-------------:|:-------------:|------------------|------------|
+| #42|        4 mm|          10 mm|             4 | Karbidi          | 0.5 mm kulmapyöristys, [4x4x10x50](https://www.ebay.com/itm/293043215931) |
+
 # V-terät
 
 V-muotoiset terät sopivat kaiverrukseen ja kulmien viistoamiseen.
