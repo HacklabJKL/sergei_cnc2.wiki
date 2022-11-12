@@ -34,6 +34,7 @@ Puuteriä on lisää myös puutyötilan oikeanpuolimmaisessa kaapissa [Boschin l
 | ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
 |:--:|:----------:|:-------------:|:-------------:|------------------|------------|
 | #41|        4 mm|          22 mm|             1 | Karbidi          | [4×4×22×45](https://www.sorotec.de/shop/End-Mill-Z1--4-0mm-ECO-22.html)
+| #33|        3 mm|          17 mm|             1 | Karbidi          | [3×3×17×38](https://www.ebay.co.uk/itm/284543996707)
 | #21|        2 mm|           8 mm|             2 | Karbidi          | [2×3.2×8×38](https://www.sorotec.de/shop/End-Mill-Double-Flute--2-0mm--downcut-spiral.html) vastakierre |
 
 
