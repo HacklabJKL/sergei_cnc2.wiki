@@ -77,9 +77,83 @@ Tämä tiedosto tallennetaan eri nimelle kuin aiempi.
 
 Viimeisenä tuplaklikataan **Edge Cuts**-tiedostoa, jossa ovat piirilevyn ulkoreunat, ja käyttöön valitaan **Cutout Tool**.
 Ulkoreunan jyrsintään voi käyttää samaa 0.8 mm terää kuin reikiinkin.
-Oletuksista vaihdetaan siis **Tool Dia** = **0.8 mm**, 
+Oletuksista vaihdetaan siis **Tool Dia** = **0.8 mm**.
 
+Jos piirilevymateriaali on kiinnitetty kaksipuoleisella teipillä alustalevyyn (kuten alempana suositellaan), voi jyrsiä koko reunan ympäri eli asettaa **Gaps** = **0**.
+Jos taas piirilevy lähtisi muuten kokonaan irti, voi jättää oletusasetuksen 4, jolloin reunoille jää pienet kiinnikkeet.
 
-# Jyrsinnän aloitus
+Lopuksi valitaan ylempi **Generate Geometry** painike, jonka kuvake kuvastaa sitä että kyseessä on vapaamuotoinen reuna.
+Alempi jyrsii aina teräväkulmaisen neliön, mutta monesti piirilevyeditorissa tehdyt pyöristetyt kulmat ovat mukavammat.
 
-Tämän voi sitten avata [LinuxCNC:n käyttöliittymään](https://github.com/HacklabJKL/sergei_cnc2/wiki/LinuxCNC-k%C3%A4ytt%C3%B6liittym%C3%A4)
+![FlatCAM Cutout](https://user-images.githubusercontent.com/922265/218183559-2cc99b34-4bb8-4d57-a09c-577ecb17e5ee.png)
+
+**Geometry Object** näkymässä asetetaan jyrsintäasetukset.
+Oletuksista muutetaan **Spindle speed** = **24000**.
+Painetaan **Generate CNCJob** ja tallennetaan tulos uuteen tiedostoon.
+
+![FlatCAM Cutout Geometry](https://user-images.githubusercontent.com/922265/218184535-0f60ff7c-cd0a-402c-9ea2-6845f27e00b6.png)
+
+## Piirilevymateriaalin kiinnitys
+
+Piirilevyn alle tarvitaan tasainen hukkapala, esimerkiksi lastulevyn kappale sopii hyvin.
+Olen todennut näppärimmäksi kiinnittää piirilevyn ohuella kaksipuoleisella teipillä alustaan, jolloin se pysyy hyvin paikallaan koko jyrsinnän ajan.
+Muitakin tapoja voi käyttää, jyrsintävoimat ovat hyvin pienet joten kiinnitykseltä ei vaadita paljoa.
+
+Alustapala kannattaa sijoittaa symmetrisesti jyrsinpöydän keskelle.
+Jyrsimessä pöytänä käytetyt alumiiniprofiilit eivät ole täydellisen tasaisia, joten näin saadaan alusta mahdollisimman suoraan.
+
+## Jyrsinterän kiinnitys
+
+Ensimmäiseksi käytetään kaiverrusterää.
+Sekä sen että ohuiden jyrsinterien kiinnityksessä kannattaa olla erityisen huolellinen puhtauden suhteen.
+Pienikin roska terän, holkin ja karan välissä aiheuttaa sen, että terä ei pyöri suorassa eikä tee niin tarkkaa jälkeä.
+Jos heitto on erityisen iso, se voi johtaa terän katkeamiseen.
+
+Jos holkki on pölyisen näköinen, kannattaa se puhdistaa paineilmalla.
+Karan kiinnityskartion sisäpinnan voi pyyhkäistä räsyllä, joskin se on yleensä aika hyvin suojassa pölyltä.
+Kun terä on kiinnitetty paikalleen, sitä voi käsin pyörittää - silmällä ei pitäisi olla havaittavissa minkäänlaista vaappumista.
+Laatikossa on myös mittakello jolla asian voi varmistaa tarkemmin, mutta se on jo hieman liioittelua.
+
+## Nollakohdan asetus
+
+Piirilevyeditorista riippuen nollakohta voi olla joko levyn nurkassa, tai jossain ihan hassussa paikassa.
+FlatCAM:ssa näkee koordinaattiarvot.
+
+X- ja Y-koordinaattien asettamista varten jyrsin ajetaan haluttuun kohtaan.
+Nollausnapit löytyvät suoraan ohjaimesta.
+Mikäli piirilevyn koordinaatit eivät ala nollasta, voi hyödyntää **Camera**-välilehden asetusnappia jossa koordinaatit voi syöttää numeroina.
+
+Z-koordinaatin nollaukseen käytetään mittalevyä, sillä korkeuden täytyy olla tarkasti oikein.
+Se kytketään **Probe**-porttiin ja asetetaan jyrsinterän alapuolelle.
+Sitten painetaan **Probe Z with pad** ja pidetään vihreää **Run**-nappia pohjassa niin että jyrsin mittaa korkeuden.
+Mittaus kannattaa tehdä piirilevyn alueen keskivaiheilta.
+
+## Piirilevykuvioiden jyrsintä
+
+Avataan aiemmin tallennettu piirilevykuvioiden G-koodi.
+Varmista näkymästä että jyrsinterän paikka suhteessa jyrsintäkuvioihin on odotettu, eli että nollakohta on oikein.
+
+Varmista myös että sivupalkin **Air blast** on **Auto**-asennossa.
+Tällöin paineilma puhaltaa jyrsintäpölyt pois terän tieltä ja lopputulos on siistimpi.
+
+Jyrsinnän voi aloittaa **Run**-napista.
+
+Mikäli jyrsintäsyvyys ei näytä täsmälleen oikealta, voi sitä hienosäätää ohjaimesta valitsemalla [Enable Offsets](https://github.com/HacklabJKL/sergei_cnc2/wiki/Ohjauskytkimet-ja--konsoli) valinnalla.
+
+## Reikien ja ulkoreunojen jyrsintä
+
+Kaiverruksen jälkeen vaihdetaan 0.8 mm leveä jyrsinterä, ja nollataan Z-korkeus uudelleen.
+Tämän voi tehdä joko mittalevyllä tai silmämääräisesti, koska läpijyrsinnässä on hieman virhemarginaalia.
+
+Ajetaan vuorollaan ensin reikien jyrsintätiedosto ja sitten ulkoreunojen tiedosto.
+
+## Vinkkejä kaksipuoleisen levyn jyrsintään
+
+Ylläolevalla tavalla voi jyrsiä kuviot yhdelle puolelle levyä.
+Toinen puoli voi olla joko tyhjä tai siellä voi olla yhtenäinen kupari, käytetystä piirilevymateriaalista riippuen.
+
+Kaksipuoleisen levyn jyrsintätiedostot tehdään muuten samoin, mutta toisen puolen kuviot sekä ulkoreuna tehdään peilikuvina verrattuna Gerber-tiedostoihin.
+
+Jotta piirilevymateriaalin saa käännettyä täsmällisesti, siihen jyrsitään piirilevyn alueen ulkopuolelle hukkapalaan asti ulottuvat kohdistusreiät. Reikiin työnnetään pienet kohdistustapit ja näin toisen puolen kuviot osuvat täsmälleen kohdalleen.
+
+Kaksipuoleisen piirilevyn jyrsinnästä on tarkemmin [FlatCAM:n omassa ohjeessa](http://flatcam.org/manual/doubleside.html).
