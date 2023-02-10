@@ -8,6 +8,17 @@ Ensimmäiseksi jyrsitään kapealla kaiverrusterällä pois kupari haluttujen al
 Mahdolliset tyhjät alueet kannattaa jo piirilevyeditorissa täyttää esimerkiksi maatasolla, muutoin ne jäävät vain ylimääräisiksi kuparialueiksi jotka eivät ole yhteydessä mihinkään.
 Jyrsin tekee johtimien ympärille vain kapeat eristysvälit, eikä tarpeetonta kuparia ole tarpeen jyrsiä kokonaan pois kaikkialta.
 
+## Suunnitteluparametrit
+
+Kerhon jyrsimelle sopivat minimikoot piirilevynsuunnitteluun.
+Isompia kannattaa käyttää kun se on mahdollista.
+
+* **Trace width:** >= 0.3 mm
+* **Trace space:** >= 0.2 mm
+* **Hole size:** >= 0.8 mm
+
+Pienempiä reikiä varten ei ole toistaiseksi hankittu teriä, mutta teknisesti n. 0.3 mm on vielä mahdollista porata.
+
 ## Tiedostojen lataus FlatCAMiin
 
 Yksikerroksiseen piirilevyyn tarvitaan yleensä kolme tiedostoa: **Front Copper**, **Edge Cuts** ja **Drills**.
