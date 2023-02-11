@@ -8,7 +8,8 @@ Ensimmäiseksi jyrsitään kapealla kaiverrusterällä pois kupari haluttujen al
 Mahdolliset tyhjät alueet kannattaa jo piirilevyeditorissa täyttää esimerkiksi maatasolla, muutoin ne jäävät vain ylimääräisiksi kuparialueiksi jotka eivät ole yhteydessä mihinkään.
 Jyrsin tekee johtimien ympärille vain kapeat eristysvälit, eikä tarpeetonta kuparia ole tarpeen jyrsiä kokonaan pois kaikkialta.
 
-![Valmis piirilevy](https://user-images.githubusercontent.com/922265/218275771-3db2242d-afca-43e2-816c-2f6853de6e1a.png)
+<img src="https://user-images.githubusercontent.com/922265/218275771-3db2242d-afca-43e2-816c-2f6853de6e1a.png" width="400" /> <a href="https://www.youtube.com/watch?v=8mO9gfq7ywM"><img src="https://user-images.githubusercontent.com/922265/218276490-7ee11bbb-66cc-43ae-bf80-a67f3aa2ccc9.png" /></a>
+
 
 ## Suunnitteluparametrit
 
