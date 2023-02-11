@@ -19,6 +19,8 @@ Isompia kannattaa käyttää kun se on mahdollista.
 
 Pienempiä reikiä varten ei ole toistaiseksi hankittu teriä, mutta teknisesti n. 0.3 mm on vielä mahdollista porata.
 
+![Piirilevyn parametrit](https://user-images.githubusercontent.com/922265/218275544-95668a1f-4ab3-4863-abdf-fbd5afbc4d29.png)
+
 ## Tiedostojen lataus FlatCAMiin
 
 FlatCAM:n viimeisin julkaisu on muutaman vuoden takaa, joten kannattaa käyttää uusinta Beta-versiota.
@@ -111,12 +113,16 @@ Painetaan **Generate CNCJob** ja tallennetaan tulos uuteen tiedostoon.
 ## Piirilevymateriaalin kiinnitys
 
 Piirilevyn alle tarvitaan tasainen hukkapala, esimerkiksi lastulevyn kappale sopii hyvin.
-Olen todennut näppärimmäksi kiinnittää piirilevyn ohuella kaksipuoleisella teipillä alustaan, jolloin se pysyy hyvin paikallaan koko jyrsinnän ajan.
+Piirilevyn saa hyvin kiinni alustaan joko ohuella kaksipuoleisella teipillä, tai sitten kiinnittämällä molempiin maalarinteippiä jotka sitten pikaliimataan yhteen.
 Muitakin tapoja voi käyttää, jyrsintävoimat ovat hyvin pienet joten kiinnitykseltä ei vaadita paljoa.
+
+![Piirilevyn kiinnitys alustaan](https://user-images.githubusercontent.com/922265/218275634-975df045-8fd5-469a-9e64-59598f50ba44.png)
 
 Alustapala kannattaa sijoittaa symmetrisesti jyrsinpöydän keskelle.
 Jyrsimessä pöytänä käytetyt alumiiniprofiilit eivät ole täydellisen tasaisia, joten näin saadaan alusta mahdollisimman suoraan.
 Kiinnityspaloja ei kannata kiristää ylettömästi, koska sekin vääntää piirilevyä mutkalle.
+
+![Alustan kiinnitys jyrsimeen](https://user-images.githubusercontent.com/922265/218275668-97eda2b5-aba3-402b-9cae-87b709a1fba4.png)
 
 ## Jyrsinterän kiinnitys
 
