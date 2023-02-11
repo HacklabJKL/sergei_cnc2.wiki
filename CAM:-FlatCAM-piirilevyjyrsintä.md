@@ -21,6 +21,10 @@ Pienempiä reikiä varten ei ole toistaiseksi hankittu teriä, mutta teknisesti 
 
 ## Tiedostojen lataus FlatCAMiin
 
+FlatCAM:n viimeisin julkaisu on muutaman vuoden takaa, joten kannattaa käyttää uusinta Beta-versiota.
+CNC:n ohjauskoneelle se on asennettu valmiiksi.
+Omalle koneelle voi ladata kerhon jyrsimelle sopivat oletusasetukset [täältä](https://github.com/HacklabJKL/sergei_cnc2/tree/main/CAM_configs/FlatCAM).
+
 Yksikerroksiseen piirilevyyn tarvitaan yleensä kolme tiedostoa: **Front Copper**, **Edge Cuts** ja **Drills**.
 Näistä ensimmäinen sisältää piirilevykuviot, toinen piirilevyn ulkorajat ja viimeinen porattavien reikien tiedot.
 FlatCAM:ssa kuviot ja rajat avataan valikosta **File** -> **Open Gerber** ja poraustiedot **File** -> **Open Excellon**.
@@ -32,31 +36,32 @@ Tiedostojen avauksen jälkeen näkymän pitäisi näyttää suunnilleen tältä:
 ## Kuvioiden jyrsintäpolut
 
 Kuvioiden jyrsintään sopii erityisen hyvin [terä numero #91](https://github.com/HacklabJKL/sergei_cnc2/wiki/Jyrsinter%C3%A4t#v-ter%C3%A4t).
-Se on 45° kulmassa oleva kaiverrusterä, joka tekee n. 0.1 mm leveän uran.
-Vähemmän tarkkoihin piirilevyihin voi käyttää myös terää **#92** joka tekee n. 0.3 mm leveän uran.
-Tällöin isojen alueiden jyrsintä on nopeampaa.
+Se on 45° kulmassa oleva kaiverrusterä, joka tekee n. 0.2 mm leveän uran.
 
 FlatCAM:ssa tuplaklikataan tiedostolistasta kuviot sisältävää **F_Cu** tiedostoa, jolloin avautuu **Properties**-välilehti.
 Siinä valitaan **Isolation routing**.
-Oletusasetuksena on 0.1 mm leveä terä.
-**Passes** kannattaa nostaa esimerkiksi 5:een, jotta eristysväli on leveämpi.
-Sitten painetaan **Generate Geometry**.
+Oletusasetukset 0.25 mm ja 5 passes sopivat useimmille piirilevyille.
 
-![FlatCAM Isolation Tool](https://user-images.githubusercontent.com/922265/218177677-cce481d9-01f8-4feb-b87c-33826f451638.png)
+Mikäli piirilevykuvassa on käytetty 0.2 mm eristevälejä, pitää **Tools**-taulukossa halkaisijaksi **Dia** vaihtaa 0.19 mm.
+Tällöin terä jyrsii hieman matalammalta ja ura on kapeampi.
 
-Tämän jälkeen aukeaa **Geometry Object** näkymä, jossa täytyy asettaa jyrsintäparametrit.
-Oletuksista täytyy muuttaa **V-Tip Angle** = **45°** ja **Spindle speed** = **24000**.
+Lopuksi painetaan **Generate Geometry**.
+
+![FlatCAM Isolation Tool](https://user-images.githubusercontent.com/922265/218274359-0bf6dfbc-43de-47d5-bedf-5de7a54bdbb8.png)
+
+Tämän jälkeen aukeaa **Geometry Object** näkymä, jossa asetetaan terän koko ja jyrsintäparametrit.
+Terän asetukset ovat **V-Tip Dia** = **0.10 mm** ja **V-Tip Angle** = **45°**.
+Jyrsintänopeuksiksi sopivat **Feedrate X-Y** = **500 mm/min**, **Feedrate Z** = **250 mm/min** ja **Spindle speed** = **24000**.
+Näiden pitäisi olla oletuksina, mutta kannattaa tarkistaa.
 Sitten painetaan **Generate CNCJob**.
 
-![FlatCAM Geometry Object](https://user-images.githubusercontent.com/922265/218178555-5118b67f-4bdf-45bf-9d80-65cd010b8664.png)
+![FlatCAM Geometry Object](https://user-images.githubusercontent.com/922265/218274609-c24e1175-10bb-4fa3-9b30-23d23b6264ce.png)
 
 Nyt lopputuloksena olevat eristevälit näkyvät esikatselussa sinisenä.
 Vasemmasta reunasta näkyy arvioitu jyrsintäaika.
-Käytännössä feedratea voi lennosta hieman nostaa kun jyrsintä on lähtenyt hyvin alkuun, mikä lyhentää aikaa.
-
 Jyrsintäpolku tallennetaan G-koodiksi valitsemalla **Save CNC Code**.
 
-![FlatCAM CNC Job](https://user-images.githubusercontent.com/922265/218179139-a6b0c4c8-4b6d-4090-943c-e0de3a5f44fd.png)
+![FlatCAM CNC Job](https://user-images.githubusercontent.com/922265/218274652-2b062e61-d153-43f5-899a-f01b591724f4.png)
 
 ## Reikien jyrsintäpolut
 
@@ -66,20 +71,19 @@ Käytännössä helpointa on käyttää reiän koosta riippumatta 0.8 mm leveä�
 Sillä voi tehdä myös isommat reiät jyrsimällä ympyrän.
 
 Valitse listasta **shift**-näppäimen kanssa klikkaamalla kaikki koot, ja avaa sitten **UTILITIES**-valikko.
-**Milling Diameter** on oletuksena 0.8 mm.
-FlatCAM:ssa on kuitenkin sellainen ominaisuus, että jos jyrsittävänä on 0.8 mm reikiä, täytyy terän koko asettaa aavistuksen pienemmäksi eli esimerkiksi arvoon 0.79 mm.
-Sitten klikataan **Mill Drills**.
+**Milling Diameter** on oletuksena oikein eli 0.8 mm, joten klikataan **Mill Drills**.
 
 Useimpiin piirilevyihin riittää 0.8 mm reikien koko.
 Mikäli on tarpeen tehdä pienempiä reikiä, täytyy niistä kullekin olla oikean kokoinen poranterä ja käyttää **Drilling Tool** valintaa.
 
-![FlatCAM Mill Drills](https://user-images.githubusercontent.com/922265/218180494-0670c894-6229-4c51-a3a6-16019a28f265.png)
+![FlatCAM Mill Drills](https://user-images.githubusercontent.com/922265/218274828-ef00f111-5b17-45d7-bc9a-6eef9110105b.png)
 
 Seuraavaksi avautuu jälleen **Geometry Object** näkymä jyrsintäasetuksia varten.
 Oletuksista kannattaa muuttaa **Multi-Depth** päälle, 0.8 mm on sopiva kerrossyvyys, ja **Spindle speed** = **24000**.
-Tavallisesti piirilevymateriaali on 1.6 mm paksua, jolloin 2.4 mm syvyys on ihan sopiva jotta reiät menevät hyvin läpi.
+Koska terä on niin ohut, pitää nopeuksia säätää alaspäin: **Feedrate X-Y** = **200 mm/min** ja **Feedrate Z** = **100 mm/min**.
+Tavallisesti piirilevymateriaali on 1.6 mm paksua, mutta oletuksena oleva 2.4 mm syvyys on ihan sopiva jotta reiät menevät hyvin läpi.
 
-![FlatCAM Drill Geometry](https://user-images.githubusercontent.com/922265/218182109-5b318ee3-f0ef-4150-b49e-f1210c0e03c4.png)
+![FlatCAM Drill Geometry](https://user-images.githubusercontent.com/922265/218274916-db4095f6-97c4-470b-bed8-ef9193e549d0.png)
 
 Lopuksi jälleen valitaan **Generate CNCJob** ja avautuvasta näkymästä **Save CNC Code**.
 Tämä tiedosto tallennetaan eri nimelle kuin aiempi.
@@ -90,8 +94,8 @@ Viimeisenä tuplaklikataan **Edge Cuts**-tiedostoa, jossa ovat piirilevyn ulkore
 Ulkoreunan jyrsintään voi käyttää samaa 0.8 mm terää kuin reikiinkin.
 Oletuksista vaihdetaan siis **Tool Dia** = **0.8 mm**.
 
-Jos piirilevymateriaali on kiinnitetty kaksipuoleisella teipillä alustalevyyn (kuten alempana suositellaan), voi jyrsiä koko reunan ympäri eli asettaa **Gaps** = **0**.
-Jos taas piirilevy lähtisi muuten kokonaan irti, voi jättää oletusasetuksen 4, jolloin reunoille jää pienet kiinnikkeet.
+Jos piirilevymateriaali on kiinnitetty kaksipuoleisella teipillä alustalevyyn (kuten alempana suositellaan), voi jyrsiä koko reunan ympäri eli antaa olla **Gaps** = **None**.
+Jos taas piirilevy lähtisi muuten kokonaan irti, valitaan 4, jolloin reunoille jää pienet kiinnikkeet.
 
 Lopuksi valitaan ylempi **Generate Geometry** painike, jonka kuvake kuvastaa sitä että kyseessä on vapaamuotoinen reuna.
 Alempi jyrsii aina teräväkulmaisen neliön, mutta monesti piirilevyeditorissa tehdyt pyöristetyt kulmat ovat mukavammat.
@@ -99,10 +103,10 @@ Alempi jyrsii aina teräväkulmaisen neliön, mutta monesti piirilevyeditorissa 
 ![FlatCAM Cutout](https://user-images.githubusercontent.com/922265/218183559-2cc99b34-4bb8-4d57-a09c-577ecb17e5ee.png)
 
 **Geometry Object** näkymässä asetetaan jyrsintäasetukset.
-Oletuksista muutetaan **Spindle speed** = **24000**.
+Oletuksista muutetaan **Feedrate X-Y** = **200 mm/min** ja **Feedrate Z** = **100 mm/min**.
 Painetaan **Generate CNCJob** ja tallennetaan tulos uuteen tiedostoon.
 
-![FlatCAM Cutout Geometry](https://user-images.githubusercontent.com/922265/218184535-0f60ff7c-cd0a-402c-9ea2-6845f27e00b6.png)
+![FlatCAM Cutout Geometry](https://user-images.githubusercontent.com/922265/218275026-6b4d285a-c9d7-488f-ae86-32a498519698.png)
 
 ## Piirilevymateriaalin kiinnitys
 
@@ -112,6 +116,7 @@ Muitakin tapoja voi käyttää, jyrsintävoimat ovat hyvin pienet joten kiinnity
 
 Alustapala kannattaa sijoittaa symmetrisesti jyrsinpöydän keskelle.
 Jyrsimessä pöytänä käytetyt alumiiniprofiilit eivät ole täydellisen tasaisia, joten näin saadaan alusta mahdollisimman suoraan.
+Kiinnityspaloja ei kannata kiristää ylettömästi, koska sekin vääntää piirilevyä mutkalle.
 
 ## Jyrsinterän kiinnitys
 
@@ -123,7 +128,7 @@ Jos heitto on erityisen iso, se voi johtaa terän katkeamiseen.
 Jos holkki on pölyisen näköinen, kannattaa se puhdistaa paineilmalla.
 Karan kiinnityskartion sisäpinnan voi pyyhkäistä räsyllä, joskin se on yleensä aika hyvin suojassa pölyltä.
 Kun terä on kiinnitetty paikalleen, sitä voi käsin pyörittää - silmällä ei pitäisi olla havaittavissa minkäänlaista vaappumista.
-Laatikossa on myös mittakello jolla asian voi varmistaa tarkemmin, mutta se on jo hieman liioittelua.
+Laatikossa on myös mittakello jolla asian voi varmistaa tarkemmin, mutta se ei yleensä ole tarpeen.
 
 ## Nollakohdan asetus
 
@@ -144,10 +149,12 @@ Mittaus kannattaa tehdä piirilevyn alueen keskivaiheilta.
 Avataan aiemmin tallennettu piirilevykuvioiden G-koodi.
 Varmista näkymästä että jyrsinterän paikka suhteessa jyrsintäkuvioihin on odotettu, eli että nollakohta on oikein.
 
-Varmista myös että sivupalkin **Air blast** on **Auto**-asennossa.
+Aseta sivupalkista **Air blast**-valinta **Auto**-asentoon.
 Tällöin paineilma puhaltaa jyrsintäpölyt pois terän tieltä ja lopputulos on siistimpi.
 
-Jyrsinnän voi aloittaa **Run**-napista.
+Jyrsinnän voi aloittaa vihreästä **Run**-napista.
+FlatCAM:n tiedostoissa on teränvaihtokäsky `M6`, joten LinuxCNC ilmoittaa heti alkuun **Insert tool 1** ja pysähtyy.
+Tästä jatketaan painamalla **Run** uudelleen.
 
 Mikäli jyrsintäsyvyys ei näytä täsmälleen oikealta, voi sitä hienosäätää ohjaimesta valitsemalla [Enable Offsets](https://github.com/HacklabJKL/sergei_cnc2/wiki/Ohjauskytkimet-ja--konsoli) valinnalla.
 
