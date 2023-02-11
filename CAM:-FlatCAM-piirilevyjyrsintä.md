@@ -4,9 +4,9 @@ Se lukee esimerkiksi [KiCad](https://www.kicad.org/):lla tehdyt [Gerber](https:/
 Siksi tällä wikisivulla on esitetty yksinkertaistettu versio yleisimpiin tapauksiin.
 
 Materiaaliksi tarvitaan kuparipinnoitettu piirilevy, joko 1- tai 2-puoleinen.
-Ensimmäiseksi jyrsitään kapealla kaiverrusterällä pois kupari haluttujen alueiden ympäriltä, jolloin ne erottuvat omiksi johtimikseen.
+Siitä jyrsitään kapealla kaiverrusterällä pois kupari haluttujen alueiden ympäriltä, jolloin ne erottuvat omiksi johtimikseen.
 Mahdolliset tyhjät alueet kannattaa jo piirilevyeditorissa täyttää esimerkiksi maatasolla, muutoin ne jäävät vain ylimääräisiksi kuparialueiksi jotka eivät ole yhteydessä mihinkään.
-Jyrsin tekee johtimien ympärille vain kapeat eristysvälit, eikä tarpeetonta kuparia ole tarpeen jyrsiä kokonaan pois kaikkialta.
+Jyrsin tekee johtimien ympärille vain kapeat eristysvälit, eikä johtimien ulkopuolelle jäävää kuparia ole tarpeen jyrsiä kokonaan pois kaikkialta.
 
 <img src="https://user-images.githubusercontent.com/922265/218275771-3db2242d-afca-43e2-816c-2f6853de6e1a.png" width="400" /> <a href="https://www.youtube.com/watch?v=8mO9gfq7ywM"><img src="https://user-images.githubusercontent.com/922265/218276490-7ee11bbb-66cc-43ae-bf80-a67f3aa2ccc9.png" /></a>
 
