@@ -27,9 +27,9 @@ Korvia raastava meteli toimii vihjeenä siitä, että nopeus ei ole kohdallaan -
 |            | 100 mm/min     | 200 mm/min  | 1000 mm/min |  800 mm/min |
 |            | 0.5 mm syvyys  | 1 mm syvyys | 2 mm syvyys | 3 mm syvyys |
 | | | | | |
-|**Alumiini**| 24000 RPM      | 15000 RPM   | 15000 RPM   | 15000 RPM   |
-|            | 50 mm/min      | 100 mm/min  | 500 mm/min  | 500 mm/min  |
-|            | 0.2 mm syvyys  |0.5 mm syvyys| 1 mm syvyys | 5 mm syvyys |
+|**Alumiini**| 24000 RPM      | 24000 RPM   | 24000 RPM   | 15000 RPM   |
+|            | 50 mm/min      | 200 mm/min  | 400 mm/min  | 500 mm/min  |
+|            | 0.2 mm syvyys  |0.5 mm syvyys| 1 mm syvyys | 3 mm syvyys |
 | | | | | |
 | **Teräs**  | 24000 RPM      | 24000 RPM   | 15000 RPM   | 10000 RPM    |
 | (karbiditerä) | 50 mm/min      | 100 mm/min   | 200 mm/min  | 200 mm/min  |
@@ -38,6 +38,11 @@ Korvia raastava meteli toimii vihjeenä siitä, että nopeus ei ole kohdallaan -
 | **Teräs**  | 20000 RPM      | 15000 RPM   | 10000 RPM   | 8000 RPM    |
 | (HSS-terä) | 50 mm/min      | 50 mm/min   | 100 mm/min  | 200 mm/min  |
 |            | 0.1 mm syvyys  |0.2 mm syvyys| 1 mm syvyys | 2 mm syvyys |
+
+Syviä muotoja jyrsittäessä kannattaa laittaa sivupalkista "Air blast: Auto" päälle, joka puhaltaa lastuja pois jyrsintäurasta.
+
+Terästä jyrsittäessä kannattaa laittaa Fluid-kohdasta leikkuunesteen syöttö 25%:iin tai suuremmaksi.
+Alumiinia voi yleensä jyrsiä ilmankin leikkuunestettä.
 
 ## Jyrsintäasetusten haku FSWizardilla
 
