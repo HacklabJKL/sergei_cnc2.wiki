@@ -21,7 +21,7 @@ Yleisterät ovat yleensä hieman kompromissiratkaisuja, jotka eivät välttämä
 | #60|        6 mm|          15 mm|             3 | Karbidi          | 6×6×15×50  |
 | #31|        3 mm|           8 mm|             4 | HSS              | [3×6×8×52](https://www.ebay.com/itm/165470796191)|
 | #30|        3 mm|           8 mm|             1 | Karbidi          | 1-flute flat, halpa yleisterä, ei suositella teräkselle |
-| #20|        2 mm|           6 mm|             3 | Karbidi          | 2×4×6×50 |
+| #20|        2 mm|           6 mm|             3 | Karbidi          | **Toistaiseksi loppu** 2×4×6×50 |
 | #15|      1.5 mm|           8 mm|             2 | Karbidi          | [1.5×3.2×8×40](https://www.ebay.com/itm/274900495717)|
 | #10|        1 mm|           5 mm|             2 | HSS              | [1×6×5×51](https://www.ebay.com/itm/165467880081)|
 | #11|      0.8 mm|           5 mm              2 | Karbidi          | [0.8×3.2×5×40](https://www.ebay.com/itm/274900495740)|
