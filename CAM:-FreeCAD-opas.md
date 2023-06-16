@@ -1,5 +1,9 @@
 Tässä ohjeessa neuvotaan työstöpolkujen eli G-koodin luonti ilmaisella [FreeCAD](https://www.freecadweb.org/)-suunnitteluohjelmalla.
 
+Aiheesta on tekstitetty opasvideo (ei ääniraitaa):
+
+[![Jyrsintäpolkujen luonti FreeCAD:lla](https://github.com/HacklabJKL/sergei_cnc2/assets/922265/ed1b93d4-6737-4fdd-9459-42990f1165c9)](https://youtu.be/3f0bIO0ujUs)
+
 # FreeCAD:n käyttöliittymän perusteet
 
 ![FreeCAD:n käyttöliittymä](https://user-images.githubusercontent.com/922265/195068602-999f94dc-6b84-40b2-bd51-358e48d80e13.png)
@@ -116,3 +120,6 @@ Tässä tärkeimmät FreeCAD:n tukemista erilaisista työstöpoluista:
 * **3D Surface**: Syvyyssuunnassa kaareutuvien pintojen jyrsintä. Sopii myös tasaisille pinnoille.
 * **3D Waterline**: Pystypintojen jyrsintä korkeuskäyrien perusteella.
 
+# Luodun polun tallennus
+
+Polku tallennetaan G-koodiksi "Post process" -valinnalla.
