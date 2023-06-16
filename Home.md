@@ -8,6 +8,8 @@ Tässä wikissä on tietoa Hacklab Jyväskylän CNC-jyrsimen käyttöön.
 * Tarkkuus: paikoitustarkkuus 0.005 mm, tyypillinen kappaleiden tarkkuus 0.1 mm tai parempi
 * Karamoottori: 6000 - 24000 RPM, 800 W, ER11-kiinnitys (terän halkaisija 0.5 - 8 mm)
 
-Ohjevideoita:
-* [Peruskäyttö](https://www.youtube.com/watch?v=2qDsgipJJFs).
-* [Ohjauslaitteet](https://www.youtube.com/watch?v=yXfVI-i1dNo)
+Ohjevideoita (tekstitys suomi/englanti sekä ääniraita):
+
+[![Peruskäyttö](https://github.com/HacklabJKL/sergei_cnc2/assets/922265/feee841f-ad8f-470e-b187-87b896627654)](https://www.youtube.com/watch?v=2qDsgipJJFs).
+
+[![Ohjauslaitteet](https://github.com/HacklabJKL/sergei_cnc2/assets/922265/275b17e5-a055-4d22-931b-9deae663171b)](https://www.youtube.com/watch?v=yXfVI-i1dNo)
