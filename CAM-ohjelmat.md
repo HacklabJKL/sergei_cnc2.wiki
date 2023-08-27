@@ -18,13 +18,13 @@ Näistä STL on 3D-tulostuksessa yleisesti käytetty, mutta se muuttaa kaarevat 
 Parempi vaihtoehto on STEP, jos käytetyt ohjelmat tukevat sitä.
 
 
-|                | NativeCAM | OpenBuilds CAM | LaserWeb | BlenderCAM | FreeCAD | Fusion 360 |
+|                | NativeCAM | OpenBuilds CAM | LaserWeb | Kiri:Moto  | BlenderCAM | FreeCAD | Fusion 360 |
 |----------------|:---------:|:--------------:|:--------:|:----------:|:-------:|:----------:|
-|Avoin lisenssi  | 🟢        | 🟢             | 🟢        | 🟢         | 🟢       | ❌         |
-|Perusmuodot     | 🟢        | 🟢             | ❌        | 🟡         | 🟡       | 🟡         |
-|2D-kuvat        | ❌        | 🟢             | 🟢        | 🟡         | 🟡       | 🟡         |
-|3D-malli STL    | ❌        | ❌             | ❌        | 🟢         | 🟢       | 🟢         |
-|3D-malli STEP   | ❌        | ❌             | ❌        | ❌         | 🟢       | 🟢         |
+|Avoin lisenssi  | 🟢        | 🟢             | 🟢        | 🟢        | 🟢         | 🟢       | ❌         |
+|Perusmuodot     | 🟢        | 🟢             | ❌        | ❌        | 🟡         | 🟡       | 🟡         |
+|2D-kuvat        | ❌        | 🟢             | 🟢        | 🟡        | 🟡         | 🟡       | 🟡         |
+|3D-malli STL    | ❌        | ❌             | ❌        | 🟢        | 🟢         | 🟢       | 🟢         |
+|3D-malli STEP   | ❌        | ❌             | ❌        | ❌        | ❌         | 🟢       | 🟢         |
 
 🟢 = tuettu ominaisuus
 
