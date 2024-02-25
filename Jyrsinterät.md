@@ -48,6 +48,7 @@ Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 
 | ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
 |:--:|:----------:|:-------------:|:-------------:|------------------|------------|
+| #96|       10 mm|           8 mm|             3 | Karbidi          | [10x6x8x35](https://www.sorotec.de/shop/Cutting-Tools/sorotec-tools/surface-milling-cutter-985/surface-milling-cutter/)
 | #69|        6 mm|          40 mm|             3 | Karbidi          | Erikoispitkä varsi, vaatii hitaan liikkeen ja ison pyörimisnopeuden. [6x6x40x150](https://www.ebay.com/itm/154648626023) |
 | #62|        6 mm|          21 mm|             1 | Karbidi          | [6×6×21×63](https://www.sorotec.de/shop/End-Mill-Z1--6-0mm-SL-21-PRO-ALU.html)
 | #32|        3 mm|          11 mm|             1 | Karbidi          | [3×3×11×39](https://www.sorotec.de/shop/End-Mill-Z1--3-0mm-SL-11-PRO-ALU.html) |
