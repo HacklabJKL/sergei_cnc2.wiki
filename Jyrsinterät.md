@@ -72,6 +72,8 @@ V-muotoiset terät sopivat kaiverrukseen ja kulmien viistoamiseen.
 | #94|        4 mm|              0 mm |          90°  | HSS              | [4×4×6×50](https://www.ebay.com/itm/164399220215) |
 | #91|      3.2 mm|              0 mm |          45°  | Karbidi          | Kaiverrukseen, [2×3.2×6x38](https://www.sorotec.de/shop/V-Router-Bit-45-.html) |
 | #92|        3 mm|            0.3 mm |          60°  | Karbidi          |            |
+| #95|      3.2 mm|            0.1 mm |          60°  | Karbidi          | Edullinen kaiverrusterä alumiinille ja pehmeämmille materiaaleille |
+| #97|        6 mm|            0.1 mm |          60°  | Karbidi          | Sopii myös teräkselle |
 
 # Pallopääterät
 
