@@ -191,6 +191,40 @@ Yksityiskohtien, kuten tekstin jyrsinnässä tulee usein ongelmaksi ettei käyte
 Tällöin vaihtoehtona on käyttää V-terää, jolla kapeistakin viivoista saa siistejä mutta uran pohja jää V-malliseksi.
 Trace-toiminto ei pyri toteuttamaan muotoa mittatarkasti, vaan seuraa valittuja ääriviivoja halutulla etäisyydellä.
 
-Trace-toiminnon asetusvalikosta lisätään alareunan +-napilla halutut ääriviivat. 
+Trace-toiminnon asetusvalikosta lisätään alareunan +-napilla halutut ääriviivat.
+Offset-toiminnolla voi asettaa jyrsinterän kulkemaan hieman ääriviivan sisäpuolelta, mikä kompensoi jyrsinterän leveyttä.
+
+![image](https://github.com/HacklabJKL/sergei_cnc2/assets/922265/9948fb7b-96f9-4698-a7ed-f3988beeda02)
+
+Trace-toiminnon asetukset:
+
+* **select**: Lisätessä ääriviivoja voit valita joko silmukoita (loops) tai yksittäisiä viivasegmenttejä (lines).
+* **type**: Follow jyrsii ääriviivan myötäisesti, clear jyrsii sisäkkäisissä kierroksissa tyhjentääkseen isomman alueen. Jälkimmäinen sopii esimerkiksi kuvioiden jyrsimiseksi pintaan, jolloin se on kuin kohdennettu rough-toiminto.
+* **cut thru**: Leikkuusyvyys suhteessa valittuun viivaan. Jos valitsit kappaleen pinnassa olevan viivan, tässä voit asettaa kuinka syvälle kuvio jyrsitään.
+* **offset**: Siirtymä millimetreissä. Positiivinen arvo jyrsii ääriviivan ulkopuolelta, negatiivinen ääriviivan sisäpuolelta.
+* **dogbones**: Tekee nurkkiin viisteet, jotka kompensoivat sitä että jyrsinterän jäljiltä kulmat jäävät pyöreiksi. Näin teräväkulmainen pala mahtuu jyrsittyyn reikään, mutta kulmiin jää pieni rako.
+
+## G-code
+
+G-code toiminnolla voi kirjoittaa käsin ohjauskäskyjä.
+Tälle on harvoin käyttöä, mutta sillä voisi esimerkiksi ohjata jyrsimen leikkuunestesyöttöä ohjelman eri vaiheissa.
+Hacklabin jyrsimessä tarvittavat toiminnot ovat jyrsimen käyttöliittymässä, josta ne on helpompi valita.
+
+## Pocket
+
+Pocket jyrsii valitun kohdan kappaleesta, eli se on kuin kohdennettu rough-toiminto.
+Erona trace-toimintoon valitaan pinta eikä ääriviivaa.
+Sitä voi käyttää rough:n vaihtoehtona kun tarvitaan yksityiskohtaisempaa asetusten säätöä.
+
+Pocket-toiminnolla voi myös jyrsiä kaarevia pintoja niiden ääriviivan suuntaisesti, mikä voi tuottaa tasaisemman lopputuloksen kuin contour-toiminto:
+
+![image](https://github.com/HacklabJKL/sergei_cnc2/assets/922265/943408d5-cff0-496d-883e-288c7214efcc)
+
+# Yleisiä vinkkejä Kiri:Moton käyttöön
+
+* Kiri:Motossa täytyy kullekin jyrsintävaiheelle asettaa terän pyörimis- ja liikenopeudet erikseen. Joskus oletuksena tulevat arvot ovat sopimattomia, kuten esimerkiksi pyörimisnopeuden oletus 1000 RPM.
+* Jos jyrsittävään STL-malliin on tehnyt muutoksia, se täytyy poistaa ja lisätä uudelleen. Jyrsintätoimintojen lista säilyy tässä, mutta esimerkiksi trace-toiminnon ääriviivat täytyy valita uudelleen.
+* Työtilan ja siinä olevan STL-mallin saa kaikki tallennettua kerralla valitsemalla oikean yläkulman valikosta Export.
+
 
 
