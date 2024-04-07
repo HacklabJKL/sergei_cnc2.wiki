@@ -64,4 +64,4 @@ Klikkaamalla voi syöttää vapaasti millimetreinä halutun syvyyden.
 
 * **Named parameter #&lt;_tool_usage&gt; not defined** - Varmista että jyrsittävät muodot tulevat vasta jyrsinterän valinnan (End Mill Change) jälkeen listalla.
 
-
+* **Poraus tai thread milling ei toimi:** - Vaihda "Endmill Change" tilalle esim. "Drill Change" ja aseta poranterän tiedot.
