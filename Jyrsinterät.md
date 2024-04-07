@@ -1,12 +1,24 @@
 Alla on lista Hacklabille hankituista jyrsinteristä.
 Jyrsinterät ovat CNC:n alla vetolaatikossa ja terien koteloon on merkitty tunnistenumerot.
 
+# Teräsuositukset aloittelijalle
+
+Nämä terät sopivat hyvin käyttöön pehmeissä materiaaleissa, kuten puussa ja muovissa.
+Terän koon voi valita sen mukaan, mikä on pienin rako joka tarvitsee jyrsiä:
+
+* 3 mm: **Terä #33**: Yksileikkuinen edullinen perusterä, 10 kpl laatikossa.
+* 6 mm: **Terä #62**: Yksileikkuinen kestävä perusterä.
+
+Terän valinnassa täytyy myös tarkistaa että sen pituus riittää jyrsimään tarpeeksi syvälle halutussa materiaalissa.
+
+# Kaikki terät
+
 Terien koko ilmoitetaan yleensä muodossa **Terän halkaisija** × **Varren halkaisija** × **Leikkuupinnan pituus** × **Kokonaispituus**.
 Leikkuupinnan pituus on hyvä olla vähintään tarvittavan leikkuusyvyyden verran.
 Joskus jyrsiessä voi karamutteri tulla tielle.
 ER11-holkkiin menee pituudesta vähintään 20 mm, eli kokonaispituus - 20 mm on etäisyys jolla jyrsimen karamutteri on jyrsintäuran pohjasta.
 
-# Yleiskäyttöön
+## Yleiskäyttöön
 
 Näitä teriä voi käyttää mille vain jyrsittävälle materiaalille, esim. puu, muovi tai alumiini.
 Rauhallisilla asetuksilla myös terästä voi jyrsiä.
@@ -27,7 +39,7 @@ Yleisterät ovat yleensä hieman kompromissiratkaisuja, jotka eivät välttämä
 | #11|      0.8 mm|           5 mm              2 | Karbidi          | [0.8×3.2×5×40](https://www.ebay.com/itm/274900495740)|
 
 
-# Puu, muovi, muut pehmeät materiaalit
+## Puu, muovi, muut pehmeät materiaalit
 
 Nämä terät sopivat pehmeille materiaaleille, mutta eivät metallille.
 Osassa teristä on vastakierre, joka vähentää jyrsittävän materiaalin reunojen rispaantumista.
@@ -53,7 +65,7 @@ Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 | #62|        6 mm|          21 mm|             1 | Karbidi          | [6×6×21×63](https://www.sorotec.de/shop/End-Mill-Z1--6-0mm-SL-21-PRO-ALU.html)
 | #32|        3 mm|          11 mm|             1 | Karbidi          | [3×3×11×39](https://www.sorotec.de/shop/End-Mill-Z1--3-0mm-SL-11-PRO-ALU.html) |
 
-# Rauta, teräs
+## Rauta, teräs
 
 Metallien jyrsintään voi käyttää alla olevien lisäksi yleisteriä.
 Näitä teriä voi käyttää myös puulle ja muille pehmeille materiaaleille.
@@ -63,7 +75,7 @@ Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 |:--:|:----------:|:-------------:|:-------------:|------------------|------------|
 | #42|        4 mm|          10 mm|             4 | Karbidi          | 0.5 mm kulmapyöristys, [4x4x10x50](https://www.ebay.com/itm/293043215931) |
 
-# V-terät
+## V-terät
 
 V-muotoiset terät sopivat kaiverrukseen ja kulmien viistoamiseen.
 
@@ -75,7 +87,7 @@ V-muotoiset terät sopivat kaiverrukseen ja kulmien viistoamiseen.
 | #95|      3.2 mm|            0.1 mm |          60°  | Karbidi          | Edullinen kaiverrusterä alumiinille ja pehmeämmille materiaaleille |
 | #97|        6 mm|            0.1 mm |          60°  | Karbidi          | Sopii myös teräkselle |
 
-# Pallopääterät
+## Pallopääterät
 
 Pallopääterillä voi jyrsiä kolmiulotteisia kaarevia pintoja.
 
