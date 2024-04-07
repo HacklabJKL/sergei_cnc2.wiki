@@ -77,7 +77,7 @@ Kun kelataan simulaatio loppuun, nähdään esikatselu siitä miltä lopputulos 
 
 Palaa lopuksi **View → Arrange** tilaan, niin käydään läpi yksityiskohtaisemmin mitä kukin vaihe tekee.
 
-# Rough: tasaisten alueiden jyrsintä
+## Rough: tasaisten alueiden jyrsintä
 
 Rough eli karkeatyöstö tehdään yleensä ensimmäisenä.
 Se jyrsii mallia kerroksittain esimerkiksi 1 mm välein alaspäin, ja kullakin kerroksella sisäkkäisissä kehissä.
@@ -103,7 +103,7 @@ Vinkkejä:
 * Isojen alueiden jyrsintään kannattaa käyttää isompaa terää. Katso huomiot teränvaihdosta alempaa.
 * Step downin voi asettaa enimmillään n. terän leveyden suuruiseksi. Isompi step down nopeuttaa jyrsintää, mutta toisaalta terän kuorma kasvaa jolloin mittatarkkuus ja pintojen sileys voi kärsiä.
 
-# Contour: Viistojen alueiden jyrsintä
+## Contour: Viistojen alueiden jyrsintä
 
 Contour liikuttaa terää X- tai Y-akselin suunnassa, seuraten kappaleen pinnanmuotoja.
 Se tuottaa kohtuullisen tasaisia viistopintoja, mutta on hidas isojen alueiden jyrsinnässä.
@@ -133,7 +133,7 @@ Vinkkejä:
 * Pallopäisellä terällä kaarevista pinnoista tulee sileämpiä.
 * Isompi terä nopeuttaa jyrsintää ja pienentää lopputuloksen pykäliä, mutta ei pysty jyrsimään pienimpiä yksityiskohtia.
 
-# Outline: Ulkoreunan jyrsintä
+## Outline: Ulkoreunan jyrsintä
 
 Kun kaikki muut vaiheet on tehty, voidaan kappale jyrsiä joko kokonaan tai melkein kokonaan irti muusta materiaalista.
 Outline-toiminto seuraa kappaleen ulkoreunaa ja jyrsii kerroksittain syvemmälle.
