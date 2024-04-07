@@ -32,6 +32,10 @@ Jyrsintäasetuksista on tarpeen asettaa syöttönopeus **Feed**, karan pyörimis
 
 Työkaluriviltä löytyvät perusmuodot, kuten suorakaide ![NativeCAM rectangle](https://user-images.githubusercontent.com/922265/200109864-d0a70434-0127-445f-896c-34e9302ba3ae.png) ja ympyrä ![NativeCAM circle](https://user-images.githubusercontent.com/922265/200109853-56ff1f18-7104-44b9-882c-45e0219d5fd6.png).
 
+Jos listassa on valmiiksi esimerkiksi "Circle" esimerkkimuotona, sen voi ottaa pois 
+![image](https://github.com/HacklabJKL/sergei_cnc2/assets/922265/0197eebe-c400-4bf6-9d9b-f5807afd3460)
+painikkeella.
+
 Painamalla ![NativeCAM add subroutine](https://user-images.githubusercontent.com/922265/200109880-1400e9b0-e0c1-4c39-bf1f-b15bfcbd91e7.png) aukeaa valikko, josta löytyy enemmän muotoja kuten ellipsi ja monikulmio.
 
 ![NativeCAM rectangle settings](https://user-images.githubusercontent.com/922265/200110048-6fa3b78e-79fb-477b-8df6-1a8ada943261.png)
