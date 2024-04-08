@@ -226,5 +226,8 @@ Pocket-toiminnolla voi myös jyrsiä kaarevia pintoja niiden ääriviivan suunta
 * Jos jyrsittävään STL-malliin on tehnyt muutoksia, se täytyy poistaa ja lisätä uudelleen. Jyrsintätoimintojen lista säilyy tässä, mutta esimerkiksi trace-toiminnon ääriviivat täytyy valita uudelleen.
 * Työtilan ja siinä olevan STL-mallin saa kaikki tallennettua kerralla valitsemalla oikean yläkulman valikosta Export.
 
+## Teränvaihdot
 
+Tällä hetkellä helpointa on tehdä erillinen tiedosto jokaiselle terälle mitä jyrsinnässä käyttää.
+Hacklabin CNC:n käyttöliittymässä jostain syystä teränvaihtojen jälkeinen pituuden asetus ei toimi.
 
