@@ -75,7 +75,7 @@ Huomio: jos kaapin molemmat takaseinät ovat vasten esteitä, on järkevää nos
 ### Y-akselin asennus
 1. Aseta Y-akselin lineaariyksikkö alarungon päälle.
 2. Laita kiinnityspultit aluilleen kierteillä.
-3. Varmista mittakellolla että lineaariyksikkö on yhdensuuntainen Y-akselin lineaarijohteiden kanssa sekä pysty- että vaakasuunnassa.
+3. Varmista mittakellolla että lineaariyksikkö on yhdensuuntainen pöytää tukevien lineaarijohteiden kanssa sekä pysty- että vaakasuunnassa.
 4. Tarkista rakotulkilla että se on tiivisti vasten alarunkoa jokaisen pultin kohdalla. Tarvittaessa lisää prikkoja.
 5. Kiristä pultit tiukasti.
 6. Liu'uta pöytä paikalleen ja kiinnitä sen työntövarsi lineaariyksikön kelkkaan.
