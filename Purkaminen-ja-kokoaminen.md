@@ -80,3 +80,25 @@ Huomio: jos kaapin molemmat takaseinät ovat vasten esteitä, on järkevää nos
 5. Kiristä pultit tiukasti.
 6. Liu'uta pöytä paikalleen ja kiinnitä sen työntövarsi lineaariyksikön kelkkaan.
 7. Asenna pölysuojat.
+
+## Laitteiston testaus ja käyttöönotto
+
+Kun johdot on kytketty takaisin, testaa laitteiston toiminta:
+
+1. Ennen kotiutusta, testaa käyttöliittymän jog-toiminnolla että kukin akseli liikkuu ongelmitta.
+2. Avaa "View HAL configuration" ja lisää Watch-ikkunaan `joint.0.home-sw-in`, `joint.1.home-sw-in` ja `joint.2.home-sw-in`. Aja jog:lla akselit varovasti kotiutuskytkimiin ja varmista että ne aktivoituvat. Testaa "Home all" -napin toiminta.
+3. Tarkista käyttöliittymän indikaattoreista että ovikytkin ja hätäseis toimii.
+4. Testaa karamoottorin toiminta.
+5. Kytke probe ja tarkista käyttöliittymän indikaattorista että se tunnistaa kosketuksen karaan.
+
+## Ohjelmallinen kalibrointi
+
+Pienet epätarkkuudet akselien asennossa voidaan kompensoida ohjelmallisesti. Kalibrointiohjeet ovat [matrixkins](https://linuxcnc.org/docs/devel/html/man/man9/matrixkins.9.html). Arvot laitetaan `hacklab_cnc2_common.ini`-tiedostoon.
+
+Paikoituskamera täytyy kalibroida erikseen:
+
+1. Etsi ensin kuvasta piste, joka pysyy paikallaan kun Z-akselia liikutetaan. Aseta sen koordinaatit XCENTER ja YCENTER -arvoihin ini-tiedoston CAMERA-osiossa.
+2. Käynnistä linuxcnc uudelleen tai aseta samat arvot halcmd:llä `camera.center_x` ja `camera.center_y` arvoihin.
+3. Nollaa X- ja Y-akselien koordinaatit ja jyrsi V-terällä pieni piste johonkin hukkapalaan.
+4. Aja laite niin että kameran ristikko on pisteen kohdalla.
+4. Aseta ini-tiedostoon XOFF ja YOFF-arvoiksi negatiivisena ne arvot, jotka näet Preview-välilehdellä.
