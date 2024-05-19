@@ -43,3 +43,38 @@ Nyt kuljetettavana on seuraavat irralliset osat:
 * Runkotaso (n. 40 kg, 100x100x30cm)
 * Sivuseiniä (n. 10 kg/kpl, n. 100x150x5cm)
 * Irrallisia pienempiä osia.
+
+## Kokoaminen
+
+Kokoamisen voi tehdä pitkälti käänteisesti kuin purkamisen, mutta alla erityishuomioita.
+
+### Pystypalkkien kiinnitys ja suoruus
+
+1. Aseta pystypalkit paikalleen ja laita kaikki kuusiokoloruuvit aluilleen kierteissä alarungon sisällä. Huomioi että taaemman viistotuen reiät ovat sen verran isot, että ruuvin alle on hyvä laittaa prikka.
+2. Kiristä pystypalkkien ruuvit lähes kiinni. Tarkista ovatko palkkien sisäpuolella olevat tukimutterit pysyneet paikallaan, ne ovat tarpeen koska palkkien alumiiniseinä ei ole riittävän vahva kierteille. Jos jokin tukimutteri on irronnut, kierrä uusi M6-laippamutteri paikalleen pultin päähän.
+3. Käytä digitaalista vatupassia tarkistaaksesi, että palkit ovat kohtisuorassa suhteessa Y-akselin lineaarijohteisiin. Tavoite olisi enintään 0.1° heitto, mutta 0.5° on vielä kalibroitavissa pois softalla. Lisää tarvittaessa ohuita peltisuikaleita pulttien kohdalle jotta saat suoruuden kohdalleen. Esimerkiksi 1 mm paksu pelti tuottaa n. 0.2° muutoksen kulmassa.
+4. Kiristä pystypalkkien ruuvit loppuun.
+
+### X-akselin asennus
+1. Hilaa Z-akselin kelkat lähes ala-asentoon pyörittämällä trapetsiruuveja yläpäästä. Mittaa että kelkat ovat samalla korkeudella alarungosta.
+2. Nosta X-akselin lineaariyksikkö kelkkojen kohdalle. Lineaariyksikön nurkissa on pyöreät pultinkannat joiden varaan se asettuu kohdistusta varten. Kierrä takapuolelta M8-kuusiokoloruuvit lähes kiinni asti.
+3. Mittaa vatupassilla että X-akselin lineaarijohde on samansuuntainen Y-akselin lineaarijohteiden kanssa (aseta jokin suora levy Y-lineaarijohteiden välille). Tarvittaessa säädä Z-akselin kelkkoja yksitellen ylös- tai alaspäin.
+4. Avaa yksi kerrallaan M8-kuusiokoloruuvit, laita niihin kierrelukitetta ja kierrä tiukalle.
+
+### Yläpalkin asennus
+1. Nosta yläpalkki pystypalkkien päälle.
+2. Laita kaikki M6-kuusiokoloruuvit aluilleen kierteissä.
+3. Asenna hihnapyörät ja hihnat paikalleen. Jos joudut pyörittämään trapetsiruuveja asennuksen yhteydessä, varmista lopuksi X-akselin vaakasuoruus.
+4. Kiristä hihnankiristimet. Hihnojen pitäisi hieman soida jos niitä näpäyttää.
+5. Hilaa X-akseli yläasentoon hihnasta vetämällä. Tällä tavalla pystypalkkien yläpäiden välinen etäisyys asettuu samaksi kuin alapäässä.
+6. Tarkista että X-akseli pysyi vaakasuorassa hilauksen aikana - jos ei, se tarkoittaa että jokin hihnapyörä tai hihna luistaa.
+7. Kiristä pystypalkin ja yläpalkin väliset M6-kuusiokoloruuvit. Varmista että sisäpuolen tukimutterit ovat paikallaan.
+
+### Y-akselin asennus
+1. Aseta Y-akselin lineaariyksikkö alarungon päälle.
+2. Laita kiinnityspultit aluilleen kierteillä.
+3. Varmista mittakellolla että lineaariyksikkö on yhdensuuntainen Y-akselin lineaarijohteiden kanssa sekä pysty- että vaakasuunnassa.
+4. Tarkista rakotulkilla että se on tiivisti vasten alarunkoa jokaisen pultin kohdalla. Tarvittaessa lisää prikkoja.
+5. Kiristä pultit tiukasti.
+6. Liu'uta pöytä paikalleen ja kiinnitä sen työntövarsi lineaariyksikön kelkkaan.
+7. Asenna pölysuojat.
