@@ -50,6 +50,8 @@ Kokoamisen voi tehdä pitkälti käänteisesti kuin purkamisen, mutta alla erity
 
 ### Pystypalkkien kiinnitys ja suoruus
 
+Huomio: jos kaapin molemmat takaseinät ovat vasten esteitä, on järkevää nostaa X-akselin lineaariyksikkö kaapin takaosaan valmiiksi ennen pystypalkkien asennusta. Muussa tapauksessa lineaariyksikön voi nostaa myöhemminkin takaseinän kautta.
+
 1. Aseta pystypalkit paikalleen ja laita kaikki kuusiokoloruuvit aluilleen kierteissä alarungon sisällä. Huomioi että taaemman viistotuen reiät ovat sen verran isot, että ruuvin alle on hyvä laittaa prikka.
 2. Kiristä pystypalkkien ruuvit lähes kiinni. Tarkista ovatko palkkien sisäpuolella olevat tukimutterit pysyneet paikallaan, ne ovat tarpeen koska palkkien alumiiniseinä ei ole riittävän vahva kierteille. Jos jokin tukimutteri on irronnut, kierrä uusi M6-laippamutteri paikalleen pultin päähän.
 3. Käytä digitaalista vatupassia tarkistaaksesi, että palkit ovat kohtisuorassa suhteessa Y-akselin lineaarijohteisiin. Tavoite olisi enintään 0.1° heitto, mutta 0.5° on vielä kalibroitavissa pois softalla. Lisää tarvittaessa ohuita peltisuikaleita pulttien kohdalle jotta saat suoruuden kohdalleen. Esimerkiksi 1 mm paksu pelti tuottaa n. 0.2° muutoksen kulmassa.
