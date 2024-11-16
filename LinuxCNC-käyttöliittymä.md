@@ -83,3 +83,26 @@ Työkalun pituus:
 Kuvaajat:
 * **Velocity graph:** Jyrsinterän liikenopeus
 * **Path follow error:** Ohjauksen tarkkuus, ts. kuinka tarkasti jyrsin pystyy seuraamaan polkua. Nopeissa kiihtyvyyksissä voi tulla hieman virhettä. Yleensä alle 0.05 mm. Tarvittaessa voi säätää G64-asetusta.
+
+## Kameranäkymä
+
+![Screenshot_2024-11-16_17-29-22](https://github.com/user-attachments/assets/26e35ac6-3352-4477-98d0-666f6c921424)
+
+Kohdistuskamera on jyrsinkaran vieressä, oikeassa etukulmassa.
+Sen sijainti suhteessa jyrsinkaraan on kalibroitu ja sitä voi käyttää koordinaattien asettamiseen n. 0.1 millimetrin tarkkuudella.
+
+**Camera**-välilehdellä näkyvät koordinaatit vastaavat kuvassa olevaa ruksia. Se on kalibroitu siten, että ruksi pysyy fyysisesti samassa kohdassa vaikka Z-akseli olisi eri korkeuksilla. Paras tarkkuus saadaan kun kamera on lähempänä kohdetta, mutta varo ettei jyrsinterä osu kappaleeseen.
+
+Rullaamalla hiirellä kuvan päällä voi säätää punaisen kohdistusympyrän kokoa. Sillä voi paikoittaa pienten reikien keskikohdan.
+
+Oikeassa reunassa on työkalut koordinaattien nollaukseen:
+
+* **= 0** asettaa valitun koordinaatin nollaksi.
+* **= ½** asettaa valitun koordinaatin puoleen nykyisestä arvosta.
+* Numeroruutu ja **Set** asettaa koordinaatin vapaavalintaiseen arvoon.
+
+Käyttöesimerkkejä:
+
+* Kohdistaminen kappaleen kulmaan: Liikuta ohjaimella kunnes ruksi on kappaleen nurkassa, paina sitten **= 0** painikkeita.
+* Kohdistaminen kappaleen keskelle: Aja ensin yhteen reunaan, paina **=0**. Aja sitten vastakkaiseen reunaan ja paina **= ½**. Nollakohta on nyt näiden puolivälissä.
+* Kappaleen suoruuden tarkistus: Aja ruksi kappaleen reunan kohdalle. Sitten liiku joko X- tai Y-suunnassa ja katso pysyykö ruksi reunan kohdalla. Näin voit tarkistaa että kappale on koordinaattiakselien suhteen suorassa.
