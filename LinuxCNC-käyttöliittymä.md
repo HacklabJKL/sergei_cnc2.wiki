@@ -50,7 +50,7 @@ Ohjauskonsolissa on pikanapit akseleiden nollakohtien asettamiseen. **Touch off*
 
 ## Sivupalkki
 
-![image](https://user-images.githubusercontent.com/922265/192029365-458820f8-3e23-4b2e-b2e3-71e25cdb66d8.png)
+![image](https://github.com/user-attachments/assets/0e23ce28-243f-49e8-84cf-325bc08cb2ed)
 
 * **Clear notifications:** Sulkee oikeaan alakulmaan ilmestyvät LinuxCNC:n virheilmoitukset ja varoitukset.
 * **Home all axis:** Käynnistää akselien kotiutuksen, indikaattori on vihreä kun kotiutus on tehty.
@@ -79,3 +79,7 @@ Työkalun pituus:
 * **Autoset tool length:** Mittaa työkalun pituuden pöydän etureunan mittalevyllä. Hyödyllinen jos työkaluja vaihdellaan, niin Z-nollakohtaa ei tarvitse asettaa uudelleen.
 * **Clear tool length:** Palaa alkutilaan (työkalun pituus 0 mm)
 * **Set Z=0 with probe pad:** Alalaatikosta löytyvän mittalevyn kanssa voi asettaa jyrsittävän kappaleen yläpinnaksi Z=0.
+
+Kuvaajat:
+* **Velocity graph:** Jyrsinterän liikenopeus
+* **Path follow error:** Ohjauksen tarkkuus, ts. kuinka tarkasti jyrsin pystyy seuraamaan polkua. Nopeissa kiihtyvyyksissä voi tulla hieman virhettä. Yleensä alle 0.05 mm. Tarvittaessa voi säätää G64-asetusta.
