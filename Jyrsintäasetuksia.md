@@ -10,8 +10,9 @@ Jyrsintäsyvyyttä voi muuttaa vain CAM-ohjelmassa.
 
 ## Esimerkkejä jyrsintäasetuksista
 
-Tässä hyviä perusasetuksia eri materiaaleille ja terille.
+Tässä perusasetuksia eri materiaaleille ja terille.
 Nämä ovat pelkkiä karkeita nyrkkisääntöjä, paljon riippuu myös jyrsintäpolusta ja esim. terän pituudesta.
+Parempia saa FSWizardilla laskemalla.
 
 Useimmiten näitä on varaa säätää ylöspäin *Feed Override* säätimellä, kun näkee jyrsinnän lähtevän hyvin liikkeelle.
 Jos on epävarma, voi myös aluksi laittaa *Feed Override*:n vaikka 50%:iin kunnes näkee mitä tapahtuu.
@@ -31,8 +32,8 @@ Korvia raastava meteli toimii vihjeenä siitä, että nopeus ei ole kohdallaan -
 |            | 50 mm/min      | 200 mm/min  | 400 mm/min  | 500 mm/min  |
 |            | 0.2 mm syvyys  |0.5 mm syvyys| 1 mm syvyys | 3 mm syvyys |
 | | | | | |
-| **Teräs**  | 24000 RPM      | 24000 RPM   | 15000 RPM   | 10000 RPM    |
-| (karbiditerä) | 50 mm/min      | 100 mm/min   | 200 mm/min  | 200 mm/min  |
+| **Teräs**  | 24000 RPM      | 24000 RPM   | 12000 RPM   | 8000 RPM    |
+| (karbiditerä) | 50 mm/min      | 100 mm/min   | 200 mm/min  | 400 mm/min  |
 |            | 0.1 mm syvyys  |0.2 mm syvyys| 1 mm syvyys | 2 mm syvyys |
 | | | | | |
 | **Teräs**  | 20000 RPM      | 15000 RPM   | 10000 RPM   | 8000 RPM    |
