@@ -73,7 +73,8 @@ Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 
 | ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
 |:--:|:----------:|:-------------:|:-------------:|------------------|------------|
-| #42|        4 mm|          10 mm|             4 | Karbidi          | 0.5 mm kulmapyöristys, [4x4x10x50](https://www.ebay.com/itm/293043215931) |
+| #42|        4 mm|          10 mm|             4 | Karbidi + AlTiN  | 0.5 mm kulmapyöristys, [4x4x10x50](https://www.ebay.com/itm/293043215931) |
+| #64|        6 mm|          15 mm|             4 | Karbidi + AlTiN  | 0.5 mm kulmapyöristys, 6R0.5x50Lx4T 70° |
 
 ## V-terät
 
