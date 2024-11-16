@@ -1,4 +1,6 @@
-![image](https://user-images.githubusercontent.com/922265/192024747-7d3b20b3-bac9-4f41-a55d-78b3eb6f3559.png)
+
+![image](https://github.com/user-attachments/assets/1875d2ce-8e52-4d30-96c2-e710b0aa3999)
+
 
 ## Työkalurivi
 
@@ -55,6 +57,7 @@ Ohjauskonsolissa on pikanapit akseleiden nollakohtien asettamiseen. **Touch off*
 
 Tilaindikaattorit:
 * **Spindle target / at speed:** Karamoottorin tavoitenopeus, ja indikaattori onko se saavutettu.
+* **Spindle load:** Karamoottorin kuormitus. Syöttönopeutta rajataan automaattisesti jos kuormitus nousee yli 50%.
 * **+48V supply status:** Ovatko liikemoottorien virrat päällä.
 * **Mode & door switch status:** Onko ovikytkin painettuna.
 * **Emergency stop off:** Onko hätäseis pois päältä.
@@ -68,4 +71,11 @@ Koordinaatistot:
 * **Zero X/Y/Z:** Asettaa valitun koordinaatiston nollakohdan kullakin akselilla siihen, missä jyrsinterä nyt on.
 * **Koordinaatistolukemat:** Näyttää koneen absoluuttisissa koordinaateissa, mihin suhteellinen nollakohta on asetettu. Extra-rivillä näkyy ohjauskonsolista tehdyt hienosäädöt.
 
-Probe-anturi: anturilla voi nollata koordinaatiston tarkemmin. Tämä on vielä työn alla, toistaiseksi käytettävissä on laatikosta löytyvä probe-levy, jolla voi nollata Z-koordinaatin kappaleen yläpintaan.
+Ilmasuihku ja leikkuuneste:
+* **Off:** ei ilmasuihkua, **Auto:** ilmasuihku terän jyrsiessä, **Pulse**: pulssitettu ilmasuihku, **On:** ilmasuihku myös paikallaan ollessa.
+* **Fluid:** leikkuunesteen syöttö, hyödyllinen erityisesti metalleja jyrsittäessä. Yleensä n. 10% riittää, mutta aluksi voi laittaa 100% että nestettä alkaa tulla putkesta. Leikkuunestepumppu käynnistyy vain jos ilmasuihku on päällä.
+
+Työkalun pituus:
+* **Autoset tool length:** Mittaa työkalun pituuden pöydän etureunan mittalevyllä. Hyödyllinen jos työkaluja vaihdellaan, niin Z-nollakohtaa ei tarvitse asettaa uudelleen.
+* **Clear tool length:** Palaa alkutilaan (työkalun pituus 0 mm)
+* **Set Z=0 with probe pad:** Alalaatikosta löytyvän mittalevyn kanssa voi asettaa jyrsittävän kappaleen yläpinnaksi Z=0.
