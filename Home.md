@@ -6,6 +6,7 @@ Tässä wikissä on tietoa Hacklab Jyväskylän CNC-jyrsimen käyttöön.
 * Jyrsintäalue: leveys 60 cm, pituus 36 cm, korkeus 30 cm
 * Liikenopeudet: X/Y 3600 mm/min, Z 1000 mm/min
 * Tarkkuus: paikoitustarkkuus 0.005 mm, tyypillinen kappaleiden tarkkuus 0.1 mm tai parempi
+* Jäykkyys: 1-2 N/µm
 * Karamoottori: 2000 - 24000 RPM, 0.5 Nm, 800 W, ER11-kiinnitys (terän halkaisija 0.5 - 8 mm)
 
 Ohjevideoita (tekstitys suomi/englanti sekä ääniraita):
