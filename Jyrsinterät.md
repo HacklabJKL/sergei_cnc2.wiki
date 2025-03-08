@@ -7,7 +7,8 @@ Nämä terät sopivat hyvin käyttöön pehmeissä materiaaleissa, kuten puussa 
 Terän koon voi valita sen mukaan, mikä on pienin rako joka tarvitsee jyrsiä:
 
 * 3 mm: **Terä #33**: Yksileikkuinen edullinen perusterä, 10 kpl laatikossa.
-* 6 mm: **Terä #62**: Yksileikkuinen kestävä perusterä.
+* 4 mm: **Terä #41**: Yksileikkuinen edullinen perusterä, 10 kpl laatikossa.
+* 6 mm: **Terä #62**: Kaksileikkuinen kestävä perusterä.
 
 Terän valinnassa täytyy myös tarkistaa että sen pituus riittää jyrsimään tarpeeksi syvälle halutussa materiaalissa.
 
@@ -31,6 +32,7 @@ Yleisterät ovat yleensä hieman kompromissiratkaisuja, jotka eivät välttämä
 | #61|        6 mm|          38 mm|             2 | Karbidi          | [6×6×38×76](https://www.sorotec.de/shop/END-Mill-Z2-30---6-0mm-SL-38-UNI-XL.html) |
 | #63|        6 mm|          30 mm|             2 | HSS              | [6×6×30×68](https://www.ebay.com/itm/353084980268) |
 | #60|        6 mm|          15 mm|             3 | Karbidi          | 6×6×15×50  |
+| #41|        4 mm|          22 mm|             1 | Karbidi          | 4x4x22x45
 | #31|        3 mm|           8 mm|             4 | HSS              | [3×6×8×52](https://www.ebay.com/itm/165470796191)|
 | #30|        3 mm|           8 mm|             1 | Karbidi          | 1-flute flat, halpa yleisterä, ei suositella teräkselle |
 | #20|        2 mm|           6 mm|             3 | Karbidi          | 2×4×6×50 |
@@ -47,7 +49,6 @@ Puuteriä on lisää myös puutyötilan oikeanpuolimmaisessa kaapissa [Boschin l
 
 | ID | Halkaisija | Leikkuupituus | Leikkuupinnat | Terän materiaali | Lisätiedot |
 |:--:|:----------:|:-------------:|:-------------:|------------------|------------|
-| #41| **RIKKI**       4 mm|          22 mm|             1 | Karbidi          | [4×4×22×45](https://www.sorotec.de/shop/End-Mill-Z1--4-0mm-ECO-22.html)
 | #33|        3 mm|          17 mm|             1 | Karbidi          | [3×3×17×38](https://www.ebay.co.uk/itm/284543996707)
 | #21|        2 mm|           8 mm|             2 | Karbidi          | [2×3.2×8×38](https://www.sorotec.de/shop/End-Mill-Double-Flute--2-0mm--downcut-spiral.html) vastakierre |
 
@@ -62,7 +63,7 @@ Leikkuunesteen käyttö on tarpeen metalleja jyrsittäessä.
 |:--:|:----------:|:-------------:|:-------------:|------------------|------------|
 | #96|       10 mm|           8 mm|             3 | Karbidi          | [10x6x8x35](https://www.sorotec.de/shop/Cutting-Tools/sorotec-tools/surface-milling-cutter-985/surface-milling-cutter/)
 | #69|        6 mm|          40 mm|             3 | Karbidi          | Erikoispitkä varsi, vaatii hitaan liikkeen ja ison pyörimisnopeuden. [6x6x40x150](https://www.ebay.com/itm/154648626023) |
-| #62| **POIKKI**       6 mm|          21 mm|             1 | Karbidi          | [6×6×21×63](https://www.sorotec.de/shop/End-Mill-Z1--6-0mm-SL-21-PRO-ALU.html)
+| #62|        6 mm|          21 mm|             2 | Karbidi          | 6x6x20x50
 | #32|        3 mm|          11 mm|             1 | Karbidi          | [3×3×11×39](https://www.sorotec.de/shop/End-Mill-Z1--3-0mm-SL-11-PRO-ALU.html) |
 
 ## Rauta, teräs
