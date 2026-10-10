@@ -95,5 +95,13 @@ Pallopääterillä voi jyrsiä kolmiulotteisia kaarevia pintoja.
 | ID | Halkaisija | Leikkuupituus | Terän materiaali | Lisätiedot |
 |:--:|:----------:|:-------------:|------------------|------------|
 | #95|       12 mm|         10 mm | HSS              | [Tamo 1502](https://www.poratuuli.fi/tamo-jyrsintera-1502) |
-| #39|        3 mm|         20 mm | Karbidi          | [3×3×20×38](https://www.sorotec.de/shop/Radius-Mill--3-0mm-SL-20-0-ECO.html) |
+| #39|        3 mm|         20 mm | Karbidi          | katkennut? [3×3×20×38](https://www.sorotec.de/shop/Radius-Mill--3-0mm-SL-20-0-ECO.html) |
 
+## Kierrejyrsimet (thread mill)
+
+Thread mill -terillä voi jyrsiä sisä- ja ulkopuolisia kierteitä.
+Rajoittava tekijä on sisähalkaisija (terän täytyy mahtua liikkumaan) ja kierteen syvyys (terän varsi ottaa muuten kiinni kierteeseen).
+
+| ID | Terän ulkohalkaisija | Varren halkaisija | Varren pituus | Terän materiaali | Lisätiedot |
+|:--:|:----------:|:-------------:|:-------------:|------------------|------------|
+|#89 | 4.82 mm | 3.4 mm | 20 mm | Karbidi | Sisäkierre >= M6, kierreväli max. 1 mm |
